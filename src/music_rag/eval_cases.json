@@ -1,0 +1,15 @@
+[
+  {"id": "artist_01", "category": "artist", "query": "我想聽 Taylor Swift 的歌", "expected": {"artist_match": "Taylor Swift"}},
+  {"id": "artist_02", "category": "artist", "query": "有沒有 Ed Sheeran 的歌?", "expected": {"artist_match": "Ed Sheeran"}},
+  {"id": "genre_01", "category": "genre", "query": "我想聽爵士樂", "expected": {"genre_contains": ["jazz"]}},
+  {"id": "genre_02", "category": "genre", "query": "有什麼好聽的搖滾樂?", "expected": {"genre_contains": ["rock"]}},
+  {"id": "mood_01", "category": "mood", "query": "推薦一些適合運動的音樂", "expected": {"energy": [0.7, 1.0], "tempo": [120, 180], "danceability": [0.6, 1.0]}},
+  {"id": "mood_02", "category": "mood", "query": "我想聽放鬆的歌", "expected": {"energy": [0.0, 0.5], "valence": [0.3, 0.7], "acousticness": [0.3, 1.0]}},
+  {"id": "mood_03", "category": "mood", "query": "找一些悲傷的歌曲", "expected": {"valence": [0.0, 0.4], "energy": [0.0, 0.6]}},
+  {"id": "mood_04", "category": "mood", "query": "適合清晨散步的歌", "expected": {"energy": [0.3, 0.6], "tempo": [90, 120], "valence": [0.5, 0.8]}},
+  {"id": "activity_01", "category": "activity", "query": "我需要專注工作的背景音樂", "expected": {"energy": [0.3, 0.6], "speechiness": [0.0, 0.3], "instrumentalness": [0.5, 1.0]}},
+  {"id": "activity_02", "category": "activity", "query": "派對音樂推薦", "expected": {"energy": [0.7, 1.0], "danceability": [0.7, 1.0], "valence": [0.6, 1.0]}},
+  {"id": "numeric_01", "category": "numeric", "query": "找一些節奏快的歌，BPM 要在 140 以上", "expected": {"tempo": [140, 200]}},
+  {"id": "numeric_02", "category": "numeric", "query": "我想要能量很高的音樂", "expected": {"energy": [0.8, 1.0]}},
+  {"id": "edge_01", "category": "edge", "query": "隨便推薦一些歌", "expected": {}}
+]

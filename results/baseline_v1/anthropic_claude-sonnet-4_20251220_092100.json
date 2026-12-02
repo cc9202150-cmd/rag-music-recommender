@@ -1,0 +1,2095 @@
+{
+  "model": "anthropic/claude-sonnet-4",
+  "test_time": "2025-12-20 09:21:00",
+  "statistics": {
+    "model": "anthropic/claude-sonnet-4",
+    "test_time": "2025-12-20 09:21:00",
+    "total_tests": 13,
+    "successful_tests": 13,
+    "success_rate": 1.0,
+    "avg_recommend_time": 7.11,
+    "avg_llm_eval_time": 3.29,
+    "avg_total_time": 10.41,
+    "avg_t_feature_match": 0.653,
+    "avg_t_top3_match": 0.772,
+    "avg_t_top5_match": 0.777,
+    "avg_t_diversity": 0.577,
+    "avg_t_consistency": 0.686,
+    "avg_llm_relevance": 0.785,
+    "avg_llm_semantic": 0.769,
+    "avg_llm_genre": 0.8,
+    "avg_llm_mood": 0.638,
+    "avg_llm_diversity": 0.623,
+    "avg_llm_ranking": 0.608,
+    "avg_llm_satisfaction": 0.669,
+    "avg_llm_average": 0.699,
+    "avg_traditional_score": 0.677,
+    "avg_llm_score": 0.699,
+    "avg_overall_score": 0.692,
+    "std_overall_score": 0.177,
+    "grade_distribution": {
+      "A+ (≥0.9)": 0,
+      "A (0.8-0.9)": 6,
+      "B (0.7-0.8)": 2,
+      "C (0.6-0.7)": 4,
+      "D (0.5-0.6)": 0,
+      "F (<0.5)": 1
+    },
+    "sample_comments": [
+      "很好地滿足了基本需求，但可以加入更多音樂風格的多樣性",
+      "完美符合藝人查詢需求，涵蓋了Ed Sheeran的代表作品且具備良好的情緒多樣性",
+      "類型匹配完美但過度依賴Michael Bublé，缺乏真正的爵士多樣性",
+      "類型匹配完美但偏向現代流行搖滾，缺乏傳統搖滾的多樣性",
+      "系統理解運動需求但推薦的歌曲大多節拍過慢且排序不佳"
+    ],
+    "category_stats": {
+      "artist_queries": {
+        "count": 2,
+        "avg_time": 10.34,
+        "avg_overall": 0.808,
+        "avg_traditional": 0.792,
+        "avg_llm": 0.814
+      },
+      "genre_queries": {
+        "count": 2,
+        "avg_time": 9.82,
+        "avg_overall": 0.77,
+        "avg_traditional": 0.848,
+        "avg_llm": 0.736
+      },
+      "mood_queries": {
+        "count": 4,
+        "avg_time": 10.75,
+        "avg_overall": 0.547,
+        "avg_traditional": 0.49,
+        "avg_llm": 0.571
+      },
+      "activity_queries": {
+        "count": 2,
+        "avg_time": 10.0,
+        "avg_overall": 0.692,
+        "avg_traditional": 0.542,
+        "avg_llm": 0.758
+      },
+      "numeric_queries": {
+        "count": 2,
+        "avg_time": 10.64,
+        "avg_overall": 0.831,
+        "avg_traditional": 0.905,
+        "avg_llm": 0.8
+      },
+      "edge_cases": {
+        "count": 1,
+        "avg_time": 10.71,
+        "avg_overall": 0.608,
+        "avg_traditional": 0.661,
+        "avg_llm": 0.586
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "query_id": "artist_01",
+      "category": "artist_queries",
+      "query": "我想聽 Taylor Swift 的歌",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 5.68,
+      "llm_eval_time": 3.51,
+      "total_time": 9.2,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.2,
+        "t_feature_match": 1.0,
+        "t_top3_match": 1.0,
+        "t_top5_match": 1.0,
+        "t_consistency": 0.755,
+        "llm_relevance": 0.9,
+        "llm_semantic": 0.8,
+        "llm_genre": 0.9,
+        "llm_mood": 0.7,
+        "llm_diversity": 0.8,
+        "llm_ranking": 0.8,
+        "llm_satisfaction": 0.8,
+        "llm_average": 0.814,
+        "traditional_score": 0.815,
+        "llm_score": 0.814,
+        "overall_score": 0.815
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.2,
+        "genre_diversity": 0.2,
+        "unique_artists": 2,
+        "unique_genres": 2,
+        "avg_energy": 0.6184999999999999,
+        "avg_valence": 0.4055000000000001,
+        "avg_tempo": 110.84089999999999,
+        "avg_danceability": 0.5803,
+        "std_energy": 0.0970012886512339,
+        "std_valence": 0.14820880540642653,
+        "feature_match": 1.0,
+        "top3_match": 1.0,
+        "top5_match": 1.0,
+        "top10_match": 1.0,
+        "dominant_genre": "pop",
+        "dominant_genre_ratio": 0.9
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 9,
+          "semantic_understanding": 8,
+          "genre_match": 9,
+          "mood_match": 7,
+          "diversity": 8,
+          "ranking": 8,
+          "overall_satisfaction": 8
+        },
+        "best_recommendation": 1,
+        "worst_recommendation": 10,
+        "missing_suggestion": "缺少Taylor Swift的鄉村音樂風格歌曲和更多folklore/evermore專輯的indie folk風格",
+        "brief_comment": "很好地滿足了基本需求，但可以加入更多音樂風格的多樣性"
+      },
+      "expected_features": {
+        "artist_match": "Taylor Swift"
+      },
+      "top_songs": [
+        {
+          "track_name": "You Belong With Me (Taylor’s Version)",
+          "artists": "Taylor Swift",
+          "track_genre": "pop",
+          "energy": 0.773,
+          "valence": 0.474,
+          "tempo": 130.033,
+          "danceability": 0.632
+        },
+        {
+          "track_name": "Lover",
+          "artists": "Taylor Swift",
+          "track_genre": "pop",
+          "energy": 0.543,
+          "valence": 0.453,
+          "tempo": 68.505,
+          "danceability": 0.359
+        },
+        {
+          "track_name": "willow",
+          "artists": "Taylor Swift",
+          "track_genre": "pop",
+          "energy": 0.579,
+          "valence": 0.549,
+          "tempo": 80.961,
+          "danceability": 0.392
+        },
+        {
+          "track_name": "cardigan",
+          "artists": "Taylor Swift",
+          "track_genre": "pop",
+          "energy": 0.58,
+          "valence": 0.534,
+          "tempo": 130.045,
+          "danceability": 0.612
+        },
+        {
+          "track_name": "Blank Space",
+          "artists": "Taylor Swift",
+          "track_genre": "pop",
+          "energy": 0.703,
+          "valence": 0.57,
+          "tempo": 95.997,
+          "danceability": 0.76
+        },
+        {
+          "track_name": "august",
+          "artists": "Taylor Swift",
+          "track_genre": "pop",
+          "energy": 0.623,
+          "valence": 0.403,
+          "tempo": 89.937,
+          "danceability": 0.532
+        },
+        {
+          "track_name": "Wildest Dreams",
+          "artists": "Taylor Swift",
+          "track_genre": "pop",
+          "energy": 0.664,
+          "valence": 0.467,
+          "tempo": 140.06,
+          "danceability": 0.553
+        },
+        {
+          "track_name": "Don’t Blame Me",
+          "artists": "Taylor Swift",
+          "track_genre": "pop",
+          "energy": 0.534,
+          "valence": 0.193,
+          "tempo": 135.917,
+          "danceability": 0.615
+        },
+        {
+          "track_name": "Love Story",
+          "artists": "Taylor Swift",
+          "track_genre": "pop",
+          "energy": 0.741,
+          "valence": 0.306,
+          "tempo": 118.984,
+          "danceability": 0.617
+        },
+        {
+          "track_name": "I Don’t Wanna Live Forever (Fifty Shades Darker)",
+          "artists": "ZAYN;Taylor Swift",
+          "track_genre": "dance",
+          "energy": 0.445,
+          "valence": 0.106,
+          "tempo": 117.97,
+          "danceability": 0.731
+        }
+      ]
+    },
+    {
+      "query_id": "artist_02",
+      "category": "artist_queries",
+      "query": "有沒有 Ed Sheeran 的歌?",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 8.12,
+      "llm_eval_time": 3.35,
+      "total_time": 11.47,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.1,
+        "t_feature_match": 1.0,
+        "t_top3_match": 1.0,
+        "t_top5_match": 1.0,
+        "t_consistency": 0.488,
+        "llm_relevance": 1.0,
+        "llm_semantic": 0.9,
+        "llm_genre": 0.8,
+        "llm_mood": 0.7,
+        "llm_diversity": 0.8,
+        "llm_ranking": 0.7,
+        "llm_satisfaction": 0.8,
+        "llm_average": 0.814,
+        "traditional_score": 0.769,
+        "llm_score": 0.814,
+        "overall_score": 0.801
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.1,
+        "genre_diversity": 0.1,
+        "unique_artists": 1,
+        "unique_genres": 1,
+        "avg_energy": 0.5383000000000001,
+        "avg_valence": 0.46579999999999994,
+        "avg_tempo": 125.4579,
+        "avg_danceability": 0.6364,
+        "std_energy": 0.24249084518801944,
+        "std_valence": 0.2694129915204536,
+        "feature_match": 1.0,
+        "top3_match": 1.0,
+        "top5_match": 1.0,
+        "top10_match": 1.0,
+        "dominant_genre": "pop",
+        "dominant_genre_ratio": 1.0
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 10,
+          "semantic_understanding": 9,
+          "genre_match": 8,
+          "mood_match": 7,
+          "diversity": 8,
+          "ranking": 7,
+          "overall_satisfaction": 8
+        },
+        "best_recommendation": 2,
+        "worst_recommendation": 0,
+        "missing_suggestion": "缺少Ed Sheeran的民謠和acoustic版本歌曲",
+        "brief_comment": "完美符合藝人查詢需求，涵蓋了Ed Sheeran的代表作品且具備良好的情緒多樣性"
+      },
+      "expected_features": {
+        "artist_match": "Ed Sheeran"
+      },
+      "top_songs": [
+        {
+          "track_name": "Perfect",
+          "artists": "Ed Sheeran",
+          "track_genre": "pop",
+          "energy": 0.448,
+          "valence": 0.168,
+          "tempo": 95.05,
+          "danceability": 0.599
+        },
+        {
+          "track_name": "Shape of You",
+          "artists": "Ed Sheeran",
+          "track_genre": "pop",
+          "energy": 0.652,
+          "valence": 0.931,
+          "tempo": 95.977,
+          "danceability": 0.825
+        },
+        {
+          "track_name": "Autumn Leaves",
+          "artists": "Ed Sheeran",
+          "track_genre": "pop",
+          "energy": 0.257,
+          "valence": 0.431,
+          "tempo": 89.013,
+          "danceability": 0.555
+        },
+        {
+          "track_name": "Shivers",
+          "artists": "Ed Sheeran",
+          "track_genre": "pop",
+          "energy": 0.859,
+          "valence": 0.822,
+          "tempo": 141.02,
+          "danceability": 0.788
+        },
+        {
+          "track_name": "How Would You Feel (Paean)",
+          "artists": "Ed Sheeran",
+          "track_genre": "pop",
+          "energy": 0.439,
+          "valence": 0.242,
+          "tempo": 139.983,
+          "danceability": 0.618
+        },
+        {
+          "track_name": "Visiting Hours",
+          "artists": "Ed Sheeran",
+          "track_genre": "pop",
+          "energy": 0.396,
+          "valence": 0.263,
+          "tempo": 149.609,
+          "danceability": 0.471
+        },
+        {
+          "track_name": "Overpass Graffiti",
+          "artists": "Ed Sheeran",
+          "track_genre": "pop",
+          "energy": 0.849,
+          "valence": 0.774,
+          "tempo": 175.908,
+          "danceability": 0.52
+        },
+        {
+          "track_name": "The Joker and the Queen",
+          "artists": "Ed Sheeran",
+          "track_genre": "pop",
+          "energy": 0.211,
+          "valence": 0.289,
+          "tempo": 134.019,
+          "danceability": 0.567
+        },
+        {
+          "track_name": "Bad Habits",
+          "artists": "Ed Sheeran",
+          "track_genre": "pop",
+          "energy": 0.893,
+          "valence": 0.537,
+          "tempo": 126.011,
+          "danceability": 0.807
+        },
+        {
+          "track_name": "Photograph",
+          "artists": "Ed Sheeran",
+          "track_genre": "pop",
+          "energy": 0.379,
+          "valence": 0.201,
+          "tempo": 107.989,
+          "danceability": 0.614
+        }
+      ]
+    },
+    {
+      "query_id": "genre_01",
+      "category": "genre_queries",
+      "query": "我想聽爵士樂",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 6.95,
+      "llm_eval_time": 3.36,
+      "total_time": 10.3,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.3,
+        "t_feature_match": 1.0,
+        "t_top3_match": 1.0,
+        "t_top5_match": 1.0,
+        "t_consistency": 0.68,
+        "llm_relevance": 0.8,
+        "llm_semantic": 0.7,
+        "llm_genre": 1.0,
+        "llm_mood": 0.6,
+        "llm_diversity": 0.4,
+        "llm_ranking": 0.7,
+        "llm_satisfaction": 0.6,
+        "llm_average": 0.686,
+        "traditional_score": 0.828,
+        "llm_score": 0.686,
+        "overall_score": 0.728
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.5,
+        "genre_diversity": 0.1,
+        "unique_artists": 5,
+        "unique_genres": 1,
+        "avg_energy": 0.5388000000000001,
+        "avg_valence": 0.5443,
+        "avg_tempo": 124.70660000000001,
+        "avg_danceability": 0.563,
+        "std_energy": 0.18499070246907007,
+        "std_valence": 0.13516882036919609,
+        "feature_match": 1.0,
+        "top3_match": 1.0,
+        "top5_match": 1.0,
+        "top10_match": 1.0,
+        "dominant_genre": "jazz",
+        "dominant_genre_ratio": 1.0
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 8,
+          "semantic_understanding": 7,
+          "genre_match": 10,
+          "mood_match": 6,
+          "diversity": 4,
+          "ranking": 7,
+          "overall_satisfaction": 6
+        },
+        "best_recommendation": 1,
+        "worst_recommendation": 4,
+        "missing_suggestion": "缺少經典爵士樂器演奏曲和傳統爵士標準曲",
+        "brief_comment": "類型匹配完美但過度依賴Michael Bublé，缺乏真正的爵士多樣性"
+      },
+      "expected_features": {
+        "genre_contains": [
+          "jazz"
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "Just the Two of Us (feat. Bill Withers)",
+          "artists": "Grover Washington, Jr.;Bill Withers",
+          "track_genre": "jazz",
+          "energy": 0.497,
+          "valence": 0.585,
+          "tempo": 95.818,
+          "danceability": 0.749
+        },
+        {
+          "track_name": "Feeling Good",
+          "artists": "Michael Bublé",
+          "track_genre": "jazz",
+          "energy": 0.548,
+          "valence": 0.477,
+          "tempo": 115.144,
+          "danceability": 0.535
+        },
+        {
+          "track_name": "Sway",
+          "artists": "Michael Bublé",
+          "track_genre": "jazz",
+          "energy": 0.639,
+          "valence": 0.737,
+          "tempo": 125.959,
+          "danceability": 0.713
+        },
+        {
+          "track_name": "Kajra Re",
+          "artists": "Shankar;Ehsaan;Loy;Alisha Chinai;Shankar Mahadevan;Gulzar",
+          "track_genre": "jazz",
+          "energy": 0.898,
+          "valence": 0.68,
+          "tempo": 91.975,
+          "danceability": 0.484
+        },
+        {
+          "track_name": "Nenje Nenje",
+          "artists": "Harish Raghavan;Mahathi",
+          "track_genre": "jazz",
+          "energy": 0.509,
+          "valence": 0.376,
+          "tempo": 114.969,
+          "danceability": 0.669
+        },
+        {
+          "track_name": "Holly Jolly Christmas",
+          "artists": "Michael Bublé",
+          "track_genre": "jazz",
+          "energy": 0.466,
+          "valence": 0.699,
+          "tempo": 151.251,
+          "danceability": 0.649
+        },
+        {
+          "track_name": "Quando, Quando, Quando",
+          "artists": "Michael Bublé;Nelly Furtado",
+          "track_genre": "jazz",
+          "energy": 0.427,
+          "valence": 0.577,
+          "tempo": 116.042,
+          "danceability": 0.644
+        },
+        {
+          "track_name": "Me and Mrs. Jones",
+          "artists": "Michael Bublé",
+          "track_genre": "jazz",
+          "energy": 0.381,
+          "valence": 0.346,
+          "tempo": 198.154,
+          "danceability": 0.36
+        },
+        {
+          "track_name": "I'll Never Not Love You",
+          "artists": "Michael Bublé",
+          "track_genre": "jazz",
+          "energy": 0.791,
+          "valence": 0.585,
+          "tempo": 144.363,
+          "danceability": 0.492
+        },
+        {
+          "track_name": "It's Beginning to Look a Lot Like Christmas",
+          "artists": "Michael Bublé",
+          "track_genre": "jazz",
+          "energy": 0.232,
+          "valence": 0.381,
+          "tempo": 93.391,
+          "danceability": 0.335
+        }
+      ]
+    },
+    {
+      "query_id": "genre_02",
+      "category": "genre_queries",
+      "query": "有什麼好聽的搖滾樂?",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 6.25,
+      "llm_eval_time": 3.08,
+      "total_time": 9.33,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.45,
+        "t_feature_match": 1.0,
+        "t_top3_match": 1.0,
+        "t_top5_match": 1.0,
+        "t_consistency": 0.795,
+        "llm_relevance": 0.9,
+        "llm_semantic": 0.8,
+        "llm_genre": 1.0,
+        "llm_mood": 0.7,
+        "llm_diversity": 0.6,
+        "llm_ranking": 0.7,
+        "llm_satisfaction": 0.8,
+        "llm_average": 0.786,
+        "traditional_score": 0.869,
+        "llm_score": 0.786,
+        "overall_score": 0.811
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.8,
+        "genre_diversity": 0.1,
+        "unique_artists": 8,
+        "unique_genres": 1,
+        "avg_energy": 0.7754,
+        "avg_valence": 0.5285,
+        "avg_tempo": 131.9969,
+        "avg_danceability": 0.6545,
+        "std_energy": 0.05189450837998179,
+        "std_valence": 0.1535820627547371,
+        "feature_match": 1.0,
+        "top3_match": 1.0,
+        "top5_match": 1.0,
+        "top10_match": 1.0,
+        "dominant_genre": "rock",
+        "dominant_genre_ratio": 1.0
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 9,
+          "semantic_understanding": 8,
+          "genre_match": 10,
+          "mood_match": 7,
+          "diversity": 6,
+          "ranking": 7,
+          "overall_satisfaction": 8
+        },
+        "best_recommendation": 8,
+        "worst_recommendation": 3,
+        "missing_suggestion": "缺少經典搖滾、重金屬和硬搖滾風格的歌曲",
+        "brief_comment": "類型匹配完美但偏向現代流行搖滾，缺乏傳統搖滾的多樣性"
+      },
+      "expected_features": {
+        "genre_contains": [
+          "rock"
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "Sex, Drugs, Etc.",
+          "artists": "Beach Weather",
+          "track_genre": "rock",
+          "energy": 0.839,
+          "valence": 0.465,
+          "tempo": 143.969,
+          "danceability": 0.572
+        },
+        {
+          "track_name": "Sweater Weather",
+          "artists": "The Neighbourhood",
+          "track_genre": "rock",
+          "energy": 0.807,
+          "valence": 0.398,
+          "tempo": 124.053,
+          "danceability": 0.612
+        },
+        {
+          "track_name": "I Ain't Worried",
+          "artists": "OneRepublic",
+          "track_genre": "rock",
+          "energy": 0.797,
+          "valence": 0.825,
+          "tempo": 139.994,
+          "danceability": 0.704
+        },
+        {
+          "track_name": "Infinity",
+          "artists": "Jaymes Young",
+          "track_genre": "rock",
+          "energy": 0.673,
+          "valence": 0.494,
+          "tempo": 121.963,
+          "danceability": 0.671
+        },
+        {
+          "track_name": "Make You Mine",
+          "artists": "PUBLIC",
+          "track_genre": "rock",
+          "energy": 0.799,
+          "valence": 0.638,
+          "tempo": 103.014,
+          "danceability": 0.606
+        },
+        {
+          "track_name": "Choo Lo",
+          "artists": "The Local Train",
+          "track_genre": "rock",
+          "energy": 0.695,
+          "valence": 0.351,
+          "tempo": 145.957,
+          "danceability": 0.512
+        },
+        {
+          "track_name": "Thunder",
+          "artists": "Imagine Dragons",
+          "track_genre": "rock",
+          "energy": 0.822,
+          "valence": 0.288,
+          "tempo": 167.997,
+          "danceability": 0.605
+        },
+        {
+          "track_name": "Believer",
+          "artists": "Imagine Dragons",
+          "track_genre": "rock",
+          "energy": 0.78,
+          "valence": 0.666,
+          "tempo": 124.949,
+          "danceability": 0.776
+        },
+        {
+          "track_name": "Bones",
+          "artists": "Imagine Dragons",
+          "track_genre": "rock",
+          "energy": 0.742,
+          "valence": 0.571,
+          "tempo": 114.071,
+          "danceability": 0.773
+        },
+        {
+          "track_name": "Beggin'",
+          "artists": "Måneskin",
+          "track_genre": "rock",
+          "energy": 0.8,
+          "valence": 0.589,
+          "tempo": 134.002,
+          "danceability": 0.714
+        }
+      ]
+    },
+    {
+      "query_id": "mood_01",
+      "category": "mood_queries",
+      "query": "推薦一些適合運動的音樂",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 8.58,
+      "llm_eval_time": 3.48,
+      "total_time": 12.06,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 1.0,
+        "t_feature_match": 0.533,
+        "t_top3_match": 0.667,
+        "t_top5_match": 0.8,
+        "t_consistency": 0.6,
+        "llm_relevance": 0.5,
+        "llm_semantic": 0.6,
+        "llm_genre": 0.8,
+        "llm_mood": 0.4,
+        "llm_diversity": 0.8,
+        "llm_ranking": 0.4,
+        "llm_satisfaction": 0.5,
+        "llm_average": 0.571,
+        "traditional_score": 0.673,
+        "llm_score": 0.571,
+        "overall_score": 0.602
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 1.0,
+        "unique_artists": 10,
+        "unique_genres": 10,
+        "avg_energy": 0.7850000000000001,
+        "avg_valence": 0.50287,
+        "avg_tempo": 118.4339,
+        "avg_danceability": 0.5881,
+        "std_energy": 0.13616680946544937,
+        "std_valence": 0.2636894235649204,
+        "feature_match": 0.5333333333333333,
+        "top3_match": 0.6666666666666666,
+        "top5_match": 0.8,
+        "top10_match": 0.9,
+        "dominant_genre": "rock",
+        "dominant_genre_ratio": 0.1
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 5,
+          "semantic_understanding": 6,
+          "genre_match": 8,
+          "mood_match": 4,
+          "diversity": 8,
+          "ranking": 4,
+          "overall_satisfaction": 5
+        },
+        "best_recommendation": 5,
+        "worst_recommendation": 2,
+        "missing_suggestion": "缺少主流流行運動音樂和高能量高節拍的經典健身歌曲",
+        "brief_comment": "系統理解運動需求但推薦的歌曲大多節拍過慢且排序不佳"
+      },
+      "expected_features": {
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "tempo": [
+          120,
+          180
+        ],
+        "danceability": [
+          0.6,
+          1.0
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "Virtual Aerobics",
+          "artists": "Wallows",
+          "track_genre": "rock",
+          "energy": 0.55,
+          "valence": 0.72,
+          "tempo": 109.952,
+          "danceability": 0.775
+        },
+        {
+          "track_name": "Losing Weight",
+          "artists": "Cloud Rat",
+          "track_genre": "grindcore",
+          "energy": 0.994,
+          "valence": 0.198,
+          "tempo": 93.529,
+          "danceability": 0.292
+        },
+        {
+          "track_name": "Energy",
+          "artists": "Rygin King;Gabeana",
+          "track_genre": "j-dance",
+          "energy": 0.773,
+          "valence": 0.709,
+          "tempo": 115.837,
+          "danceability": 0.686
+        },
+        {
+          "track_name": "Ultimate Energy",
+          "artists": "Berg",
+          "track_genre": "trance",
+          "energy": 0.649,
+          "valence": 0.276,
+          "tempo": 138.052,
+          "danceability": 0.696
+        },
+        {
+          "track_name": "Move Your Body (Elevation) [Club Mix]",
+          "artists": "Xpansions",
+          "track_genre": "techno",
+          "energy": 0.76,
+          "valence": 0.674,
+          "tempo": 121.97,
+          "danceability": 0.709
+        },
+        {
+          "track_name": "Stereo Hearts (feat. Adam Levine)",
+          "artists": "Gym Class Heroes;Adam Levine",
+          "track_genre": "dance",
+          "energy": 0.795,
+          "valence": 0.796,
+          "tempo": 89.99,
+          "danceability": 0.646
+        },
+        {
+          "track_name": "The energy story",
+          "artists": "College",
+          "track_genre": "synth-pop",
+          "energy": 0.67,
+          "valence": 0.76,
+          "tempo": 140.002,
+          "danceability": 0.56
+        },
+        {
+          "track_name": "Feel the Weight",
+          "artists": "Dear Seattle",
+          "track_genre": "garage",
+          "energy": 0.907,
+          "valence": 0.602,
+          "tempo": 103.043,
+          "danceability": 0.48
+        },
+        {
+          "track_name": "Everybody Move Your Body",
+          "artists": "DJ Ham",
+          "track_genre": "happy",
+          "energy": 0.982,
+          "valence": 0.238,
+          "tempo": 171.964,
+          "danceability": 0.497
+        },
+        {
+          "track_name": "Endurance",
+          "artists": "Ocoeur",
+          "track_genre": "idm",
+          "energy": 0.77,
+          "valence": 0.0557,
+          "tempo": 100.0,
+          "danceability": 0.54
+        }
+      ]
+    },
+    {
+      "query_id": "mood_02",
+      "category": "mood_queries",
+      "query": "我想聽放鬆的歌",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 9.06,
+      "llm_eval_time": 3.36,
+      "total_time": 12.42,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.6,
+        "t_feature_match": 0.35,
+        "t_top3_match": 0.333,
+        "t_top5_match": 0.4,
+        "t_consistency": 0.526,
+        "llm_relevance": 0.8,
+        "llm_semantic": 0.9,
+        "llm_genre": 0.8,
+        "llm_mood": 0.6,
+        "llm_diversity": 0.7,
+        "llm_ranking": 0.5,
+        "llm_satisfaction": 0.7,
+        "llm_average": 0.714,
+        "traditional_score": 0.413,
+        "llm_score": 0.714,
+        "overall_score": 0.624
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.9,
+        "genre_diversity": 0.3,
+        "unique_artists": 9,
+        "unique_genres": 3,
+        "avg_energy": 0.4712569999999999,
+        "avg_valence": 0.173261,
+        "avg_tempo": 128.99259999999998,
+        "avg_danceability": 0.4297000000000001,
+        "std_energy": 0.3269991905204048,
+        "std_valence": 0.14657914547779297,
+        "feature_match": 0.35,
+        "top3_match": 0.3333333333333333,
+        "top5_match": 0.4,
+        "top10_match": 0.4,
+        "dominant_genre": "sleep",
+        "dominant_genre_ratio": 0.5
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 8,
+          "semantic_understanding": 9,
+          "genre_match": 8,
+          "mood_match": 6,
+          "diversity": 7,
+          "ranking": 5,
+          "overall_satisfaction": 7
+        },
+        "best_recommendation": 9,
+        "worst_recommendation": 6,
+        "missing_suggestion": "缺少高聲學特徵(acousticness)的自然音樂和輕柔的器樂演奏",
+        "brief_comment": "系統理解放鬆需求良好，但情緒匹配偏低且排序需要優化"
+      },
+      "expected_features": {
+        "energy": [
+          0.0,
+          0.5
+        ],
+        "valence": [
+          0.3,
+          0.7
+        ],
+        "acousticness": [
+          0.3,
+          1.0
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "Sleep Music to Help You Relax All Nigh",
+          "artists": "Soothing Chill Out for Insomnia",
+          "track_genre": "sleep",
+          "energy": 0.00788,
+          "valence": 0.159,
+          "tempo": 169.527,
+          "danceability": 0.281
+        },
+        {
+          "track_name": "Fan Whir",
+          "artists": "Soothing White Noise for Relaxation;Sleepicious;Rest & Relax Nature Sounds Artists;Sounds of Nature Relaxation",
+          "track_genre": "sleep",
+          "energy": 0.0608,
+          "valence": 0.0184,
+          "tempo": 94.81,
+          "danceability": 0.112
+        },
+        {
+          "track_name": "Fireplace: Winter",
+          "artists": "Relaxing Music Therapy",
+          "track_genre": "sleep",
+          "energy": 0.661,
+          "valence": 0.037,
+          "tempo": 148.871,
+          "danceability": 0.306
+        },
+        {
+          "track_name": "Be Natural",
+          "artists": "Chilly Gonzales",
+          "track_genre": "ambient",
+          "energy": 0.00189,
+          "valence": 0.179,
+          "tempo": 94.018,
+          "danceability": 0.361
+        },
+        {
+          "track_name": "Fireplace: Peaceful",
+          "artists": "Relaxing Music Therapy",
+          "track_genre": "sleep",
+          "energy": 0.554,
+          "valence": 0.0392,
+          "tempo": 75.199,
+          "danceability": 0.359
+        },
+        {
+          "track_name": "Chillout",
+          "artists": "Meeresrauschen",
+          "track_genre": "sleep",
+          "energy": 0.998,
+          "valence": 1e-05,
+          "tempo": 107.373,
+          "danceability": 0.197
+        },
+        {
+          "track_name": "caffeine and dopamine",
+          "artists": "Keepitinside",
+          "track_genre": "chill",
+          "energy": 0.674,
+          "valence": 0.31,
+          "tempo": 140.019,
+          "danceability": 0.716
+        },
+        {
+          "track_name": "Resonance",
+          "artists": "Home",
+          "track_genre": "chill",
+          "energy": 0.74,
+          "valence": 0.419,
+          "tempo": 170.098,
+          "danceability": 0.566
+        },
+        {
+          "track_name": "Chill Day",
+          "artists": "LAKEY INSPIRED",
+          "track_genre": "chill",
+          "energy": 0.386,
+          "valence": 0.385,
+          "tempo": 160.003,
+          "danceability": 0.722
+        },
+        {
+          "track_name": "Just Hold On",
+          "artists": "Presence",
+          "track_genre": "chill",
+          "energy": 0.629,
+          "valence": 0.186,
+          "tempo": 130.008,
+          "danceability": 0.677
+        }
+      ]
+    },
+    {
+      "query_id": "mood_03",
+      "category": "mood_queries",
+      "query": "找一些悲傷的歌曲",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 5.35,
+      "llm_eval_time": 2.78,
+      "total_time": 8.13,
+      "song_count": 3,
+      "metrics": {
+        "t_diversity": 1.0,
+        "t_feature_match": 0.3,
+        "t_top3_match": 1.0,
+        "t_top5_match": 1.0,
+        "t_consistency": 0.9,
+        "llm_relevance": 0.9,
+        "llm_semantic": 0.9,
+        "llm_genre": 0.8,
+        "llm_mood": 1.0,
+        "llm_diversity": 0.7,
+        "llm_ranking": 0.8,
+        "llm_satisfaction": 0.8,
+        "llm_average": 0.843,
+        "traditional_score": 0.71,
+        "llm_score": 0.843,
+        "overall_score": 0.803
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 1.0,
+        "unique_artists": 3,
+        "unique_genres": 3,
+        "avg_energy": 0.312,
+        "avg_valence": 0.148,
+        "avg_tempo": 145.14666666666668,
+        "avg_danceability": 0.6303333333333333,
+        "std_energy": 0.06441014412859722,
+        "std_valence": 0.03592584956081995,
+        "feature_match": 0.3,
+        "top3_match": 1.0,
+        "top5_match": 1.0,
+        "top10_match": 1.0,
+        "dominant_genre": "sad",
+        "dominant_genre_ratio": 0.3333333333333333
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 9,
+          "semantic_understanding": 9,
+          "genre_match": 8,
+          "mood_match": 10,
+          "diversity": 7,
+          "ranking": 8,
+          "overall_satisfaction": 8
+        },
+        "best_recommendation": 2,
+        "worst_recommendation": 1,
+        "missing_suggestion": "缺少經典的悲傷搖滾或民謠歌曲",
+        "brief_comment": "情緒匹配度極佳，但音樂類型可以更多元化"
+      },
+      "expected_features": {
+        "valence": [
+          0.0,
+          0.4
+        ],
+        "energy": [
+          0.0,
+          0.6
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "jaded",
+          "artists": "sadeyes",
+          "track_genre": "sad",
+          "energy": 0.386,
+          "valence": 0.192,
+          "tempo": 124.117,
+          "danceability": 0.703
+        },
+        {
+          "track_name": "this is what sadness feels like",
+          "artists": "JVKE",
+          "track_genre": "indie",
+          "energy": 0.321,
+          "valence": 0.148,
+          "tempo": 141.28,
+          "danceability": 0.483
+        },
+        {
+          "track_name": "Those Melancholy",
+          "artists": "Justnormal",
+          "track_genre": "study",
+          "energy": 0.229,
+          "valence": 0.104,
+          "tempo": 170.043,
+          "danceability": 0.705
+        }
+      ]
+    },
+    {
+      "query_id": "mood_04",
+      "category": "mood_queries",
+      "query": "適合清晨散步的歌",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 6.7,
+      "llm_eval_time": 3.69,
+      "total_time": 10.38,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.6,
+        "t_feature_match": 0.0,
+        "t_top3_match": 0.0,
+        "t_top5_match": 0.0,
+        "t_consistency": 0.453,
+        "llm_relevance": 0.2,
+        "llm_semantic": 0.1,
+        "llm_genre": 0.3,
+        "llm_mood": 0.1,
+        "llm_diversity": 0.2,
+        "llm_ranking": 0.1,
+        "llm_satisfaction": 0.1,
+        "llm_average": 0.157,
+        "traditional_score": 0.165,
+        "llm_score": 0.157,
+        "overall_score": 0.16
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.9,
+        "genre_diversity": 0.3,
+        "unique_artists": 9,
+        "unique_genres": 3,
+        "avg_energy": 0.34229999999999994,
+        "avg_valence": 0.09255200000000001,
+        "avg_tempo": 82.3058,
+        "avg_danceability": 0.20926,
+        "std_energy": 0.41123928314303826,
+        "std_valence": 0.13572103122213597,
+        "feature_match": 0.0,
+        "top3_match": 0.0,
+        "top5_match": 0.0,
+        "top10_match": 0.0,
+        "dominant_genre": "sleep",
+        "dominant_genre_ratio": 0.7
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 2,
+          "semantic_understanding": 1,
+          "genre_match": 3,
+          "mood_match": 1,
+          "diversity": 2,
+          "ranking": 1,
+          "overall_satisfaction": 1
+        },
+        "best_recommendation": 4,
+        "worst_recommendation": 7,
+        "missing_suggestion": "缺少輕快愉悅的流行音樂、民謠或輕音樂，應有中等能量和正面情緒的歌曲",
+        "brief_comment": "推薦結果嚴重偏向睡眠音樂，完全不符合散步所需的輕快愉悅氛圍"
+      },
+      "expected_features": {
+        "energy": [
+          0.3,
+          0.6
+        ],
+        "tempo": [
+          90,
+          120
+        ],
+        "valence": [
+          0.5,
+          0.8
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "Noise Ambience Calmness",
+          "artists": "White Noise for Babies",
+          "track_genre": "sleep",
+          "energy": 0.971,
+          "valence": 1e-05,
+          "tempo": 76.252,
+          "danceability": 0.12
+        },
+        {
+          "track_name": "Morning Prayer",
+          "artists": "Simon Wester",
+          "track_genre": "ambient",
+          "energy": 0.0167,
+          "valence": 0.0475,
+          "tempo": 62.784,
+          "danceability": 0.181
+        },
+        {
+          "track_name": "Night Walk",
+          "artists": "Gavin Luke",
+          "track_genre": "ambient",
+          "energy": 0.128,
+          "valence": 0.388,
+          "tempo": 170.246,
+          "danceability": 0.249
+        },
+        {
+          "track_name": "Morning Read",
+          "artists": "Sella Vie;Mister Calm;himood",
+          "track_genre": "study",
+          "energy": 0.145,
+          "valence": 0.332,
+          "tempo": 85.03,
+          "danceability": 0.802
+        },
+        {
+          "track_name": "Broadband Relaxing Noise and Meditative Sprinkling Rain for Child and Baby Wellness",
+          "artists": "Natural White Noise Relaxation",
+          "track_genre": "sleep",
+          "energy": 0.994,
+          "valence": 1e-05,
+          "tempo": 85.569,
+          "danceability": 0.164
+        },
+        {
+          "track_name": "Peaceful Patterns",
+          "artists": "Hatha Priya",
+          "track_genre": "sleep",
+          "energy": 0.0368,
+          "valence": 0.0605,
+          "tempo": 73.206,
+          "danceability": 0.164
+        },
+        {
+          "track_name": "Pure White Noise - Loopable with No Fade",
+          "artists": "Sleep Baby Sleep;Relaxation;White Noise Meditation;Spa Relaxation & Spa;Rest & Relax;Deep Sleep",
+          "track_genre": "sleep",
+          "energy": 0.0,
+          "valence": 0.0,
+          "tempo": 0.0,
+          "danceability": 0.0
+        },
+        {
+          "track_name": "Loopable Rain Shower for Sleep",
+          "artists": "Kundalini: Yoga, Meditation, Relaxation",
+          "track_genre": "sleep",
+          "energy": 0.93,
+          "valence": 0.0304,
+          "tempo": 68.624,
+          "danceability": 0.0976
+        },
+        {
+          "track_name": "Peace and Quiet",
+          "artists": "Zen Atlas",
+          "track_genre": "sleep",
+          "energy": 0.0385,
+          "valence": 0.0329,
+          "tempo": 70.439,
+          "danceability": 0.135
+        },
+        {
+          "track_name": "Peaceful",
+          "artists": "White Noise for Babies",
+          "track_genre": "sleep",
+          "energy": 0.163,
+          "valence": 0.0342,
+          "tempo": 130.908,
+          "danceability": 0.18
+        }
+      ]
+    },
+    {
+      "query_id": "activity_01",
+      "category": "activity_queries",
+      "query": "我需要專注工作的背景音樂",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 6.53,
+      "llm_eval_time": 3.33,
+      "total_time": 9.86,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.65,
+        "t_feature_match": 0.1,
+        "t_top3_match": 0.333,
+        "t_top5_match": 0.2,
+        "t_consistency": 0.706,
+        "llm_relevance": 0.8,
+        "llm_semantic": 0.9,
+        "llm_genre": 0.8,
+        "llm_mood": 0.7,
+        "llm_diversity": 0.6,
+        "llm_ranking": 0.6,
+        "llm_satisfaction": 0.7,
+        "llm_average": 0.729,
+        "traditional_score": 0.341,
+        "llm_score": 0.729,
+        "overall_score": 0.612
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 0.3,
+        "unique_artists": 10,
+        "unique_genres": 3,
+        "avg_energy": 0.10198900000000002,
+        "avg_valence": 0.12794,
+        "avg_tempo": 99.9685,
+        "avg_danceability": 0.30955000000000005,
+        "std_energy": 0.13161044521237666,
+        "std_valence": 0.1619170108419742,
+        "feature_match": 0.1,
+        "top3_match": 0.3333333333333333,
+        "top5_match": 0.2,
+        "top10_match": 0.2,
+        "dominant_genre": "ambient",
+        "dominant_genre_ratio": 0.5
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 8,
+          "semantic_understanding": 9,
+          "genre_match": 8,
+          "mood_match": 7,
+          "diversity": 6,
+          "ranking": 6,
+          "overall_satisfaction": 7
+        },
+        "best_recommendation": 3,
+        "worst_recommendation": 9,
+        "missing_suggestion": "缺少中等能量的器樂音樂，如輕柔的鋼琴曲或吉他演奏",
+        "brief_comment": "整體符合專注工作需求，但排序有待改善且缺乏中等能量的變化"
+      },
+      "expected_features": {
+        "energy": [
+          0.3,
+          0.6
+        ],
+        "speechiness": [
+          0.0,
+          0.3
+        ],
+        "instrumentalness": [
+          0.5,
+          1.0
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "Deep Focus",
+          "artists": "Study Music & Sounds;Study Alpha Waves;Binaural Beats Study Music",
+          "track_genre": "sleep",
+          "energy": 0.00604,
+          "valence": 0.035,
+          "tempo": 70.804,
+          "danceability": 0.147
+        },
+        {
+          "track_name": "Study Music for Focus (Alpha Waves)",
+          "artists": "Study Music & Sounds",
+          "track_genre": "sleep",
+          "energy": 0.00755,
+          "valence": 0.039,
+          "tempo": 71.227,
+          "danceability": 0.0985
+        },
+        {
+          "track_name": "Constant Attention",
+          "artists": "Glowfi",
+          "track_genre": "study",
+          "energy": 0.462,
+          "valence": 0.586,
+          "tempo": 180.008,
+          "danceability": 0.585
+        },
+        {
+          "track_name": "Forever Distant",
+          "artists": "The Echelon Effect",
+          "track_genre": "ambient",
+          "energy": 0.136,
+          "valence": 0.108,
+          "tempo": 107.105,
+          "danceability": 0.408
+        },
+        {
+          "track_name": "The Finality of It All",
+          "artists": "Project AER;Colours in Context",
+          "track_genre": "ambient",
+          "energy": 0.108,
+          "valence": 0.12,
+          "tempo": 95.054,
+          "danceability": 0.63
+        },
+        {
+          "track_name": "Distractions",
+          "artists": "Fabrizio Paterlini",
+          "track_genre": "ambient",
+          "energy": 0.0358,
+          "valence": 0.0399,
+          "tempo": 114.425,
+          "danceability": 0.123
+        },
+        {
+          "track_name": "When Shared",
+          "artists": "Project AER;v i v",
+          "track_genre": "ambient",
+          "energy": 0.17,
+          "valence": 0.213,
+          "tempo": 123.972,
+          "danceability": 0.673
+        },
+        {
+          "track_name": "White Noise for Meditation",
+          "artists": "Meditation Music Zone",
+          "track_genre": "sleep",
+          "energy": 0.017,
+          "valence": 0.0602,
+          "tempo": 89.537,
+          "danceability": 0.122
+        },
+        {
+          "track_name": "24 Preludes, Op. 34: No. 14 in E-Flat Minor (Arr. L. Stokowski for Orchestra) [Live]",
+          "artists": "Dmitri Shostakovich;Byron Nelson High School Symphony Orchestra;Gary Keller",
+          "track_genre": "ambient",
+          "energy": 0.0442,
+          "valence": 0.0384,
+          "tempo": 74.591,
+          "danceability": 0.168
+        },
+        {
+          "track_name": "Dagliga Meditationer",
+          "artists": "Avslappning Sound",
+          "track_genre": "sleep",
+          "energy": 0.0333,
+          "valence": 0.0399,
+          "tempo": 72.962,
+          "danceability": 0.141
+        }
+      ]
+    },
+    {
+      "query_id": "activity_02",
+      "category": "activity_queries",
+      "query": "派對音樂推薦",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 7.15,
+      "llm_eval_time": 2.98,
+      "total_time": 10.13,
+      "song_count": 5,
+      "metrics": {
+        "t_diversity": 0.8,
+        "t_feature_match": 0.5,
+        "t_top3_match": 1.0,
+        "t_top5_match": 1.0,
+        "t_consistency": 0.819,
+        "llm_relevance": 0.9,
+        "llm_semantic": 0.9,
+        "llm_genre": 0.8,
+        "llm_mood": 0.8,
+        "llm_diversity": 0.6,
+        "llm_ranking": 0.7,
+        "llm_satisfaction": 0.8,
+        "llm_average": 0.786,
+        "traditional_score": 0.742,
+        "llm_score": 0.786,
+        "overall_score": 0.773
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 0.6,
+        "unique_artists": 5,
+        "unique_genres": 3,
+        "avg_energy": 0.8886000000000001,
+        "avg_valence": 0.806,
+        "avg_tempo": 138.2154,
+        "avg_danceability": 0.792,
+        "std_energy": 0.09430291617972374,
+        "std_valence": 0.08696895997998369,
+        "feature_match": 0.5,
+        "top3_match": 1.0,
+        "top5_match": 1.0,
+        "top10_match": 1.0,
+        "dominant_genre": "party",
+        "dominant_genre_ratio": 0.6
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 9,
+          "semantic_understanding": 9,
+          "genre_match": 8,
+          "mood_match": 8,
+          "diversity": 6,
+          "ranking": 7,
+          "overall_satisfaction": 8
+        },
+        "best_recommendation": 3,
+        "worst_recommendation": 4,
+        "missing_suggestion": "缺少主流流行派對歌曲和電子舞曲",
+        "brief_comment": "推薦內容高度符合派對主題，但多樣性略顯不足且排序可優化"
+      },
+      "expected_features": {
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "danceability": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.6,
+          1.0
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "Partyfreak",
+          "artists": "PartyfrieX",
+          "track_genre": "happy",
+          "energy": 0.919,
+          "valence": 0.889,
+          "tempo": 151.995,
+          "danceability": 0.732
+        },
+        {
+          "track_name": "Ja Achmed - Party Version",
+          "artists": "DJ Mox",
+          "track_genre": "party",
+          "energy": 0.992,
+          "valence": 0.832,
+          "tempo": 130.05,
+          "danceability": 0.753
+        },
+        {
+          "track_name": "Rock This Party - Everybody Dance Now",
+          "artists": "Bob Sinclar;Cutee B.;DollarMan;Big Ali;Makedah",
+          "track_genre": "disco",
+          "energy": 0.823,
+          "valence": 0.902,
+          "tempo": 128.009,
+          "danceability": 0.893
+        },
+        {
+          "track_name": "Partyanimal",
+          "artists": "Micha von der Rampe",
+          "track_genre": "party",
+          "energy": 0.74,
+          "valence": 0.7,
+          "tempo": 138.069,
+          "danceability": 0.814
+        },
+        {
+          "track_name": "Superjeilezick - Party Mix",
+          "artists": "Brings",
+          "track_genre": "party",
+          "energy": 0.969,
+          "valence": 0.707,
+          "tempo": 142.954,
+          "danceability": 0.768
+        }
+      ]
+    },
+    {
+      "query_id": "numeric_01",
+      "category": "numeric_queries",
+      "query": "找一些節奏快的歌，BPM 要在 140 以上",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 7.63,
+      "llm_eval_time": 3.3,
+      "total_time": 10.93,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.65,
+        "t_feature_match": 1.0,
+        "t_top3_match": 1.0,
+        "t_top5_match": 1.0,
+        "t_consistency": 0.687,
+        "llm_relevance": 1.0,
+        "llm_semantic": 0.9,
+        "llm_genre": 0.8,
+        "llm_mood": 0.7,
+        "llm_diversity": 0.8,
+        "llm_ranking": 0.6,
+        "llm_satisfaction": 0.8,
+        "llm_average": 0.8,
+        "traditional_score": 0.899,
+        "llm_score": 0.8,
+        "overall_score": 0.83
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.8,
+        "genre_diversity": 0.5,
+        "unique_artists": 8,
+        "unique_genres": 5,
+        "avg_energy": 0.9265000000000001,
+        "avg_valence": 0.23801,
+        "avg_tempo": 162.5751,
+        "avg_danceability": 0.5564000000000001,
+        "std_energy": 0.09246539893387148,
+        "std_valence": 0.22093990336740893,
+        "feature_match": 1.0,
+        "top3_match": 1.0,
+        "top5_match": 1.0,
+        "top10_match": 1.0,
+        "dominant_genre": "happy",
+        "dominant_genre_ratio": 0.4
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 10,
+          "semantic_understanding": 9,
+          "genre_match": 8,
+          "mood_match": 7,
+          "diversity": 8,
+          "ranking": 6,
+          "overall_satisfaction": 8
+        },
+        "best_recommendation": 1,
+        "worst_recommendation": 3,
+        "missing_suggestion": "缺少一些主流的高BPM電子舞曲或搖滾類型歌曲",
+        "brief_comment": "所有歌曲都符合BPM要求，類型多樣，但排序可以更優化"
+      },
+      "expected_features": {
+        "tempo": [
+          140,
+          200
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "Beats Time - Edit",
+          "artists": "The Stunned Guys",
+          "track_genre": "happy",
+          "energy": 0.704,
+          "valence": 0.272,
+          "tempo": 185.793,
+          "danceability": 0.616
+        },
+        {
+          "track_name": "Fast Life - Radio Edit",
+          "artists": "Re-Style",
+          "track_genre": "happy",
+          "energy": 0.997,
+          "valence": 0.0588,
+          "tempo": 175.079,
+          "danceability": 0.436
+        },
+        {
+          "track_name": "Slowly, Clearly And Calmly",
+          "artists": "Yasume",
+          "track_genre": "idm",
+          "energy": 0.852,
+          "valence": 0.164,
+          "tempo": 148.021,
+          "danceability": 0.692
+        },
+        {
+          "track_name": "All Over You",
+          "artists": "The Upbeats",
+          "track_genre": "drum-and-bass",
+          "energy": 0.853,
+          "valence": 0.229,
+          "tempo": 170.057,
+          "danceability": 0.675
+        },
+        {
+          "track_name": "Adrenaline - Mix Edit",
+          "artists": "NG Rezonance",
+          "track_genre": "trance",
+          "energy": 0.994,
+          "valence": 0.0693,
+          "tempo": 140.037,
+          "danceability": 0.51
+        },
+        {
+          "track_name": "We Don't Lie",
+          "artists": "The Upbeats",
+          "track_genre": "drum-and-bass",
+          "energy": 0.913,
+          "valence": 0.313,
+          "tempo": 175.109,
+          "danceability": 0.661
+        },
+        {
+          "track_name": "Adrenaline - Instrumental Radio Edit",
+          "artists": "NG Rezonance",
+          "track_genre": "trance",
+          "energy": 0.989,
+          "valence": 0.0388,
+          "tempo": 140.039,
+          "danceability": 0.526
+        },
+        {
+          "track_name": "Dancing Together",
+          "artists": "Critical Mass",
+          "track_genre": "happy",
+          "energy": 0.98,
+          "valence": 0.794,
+          "tempo": 161.704,
+          "danceability": 0.483
+        },
+        {
+          "track_name": "Rhythm Of The Night",
+          "artists": "Sound Rush",
+          "track_genre": "hardstyle",
+          "energy": 0.984,
+          "valence": 0.402,
+          "tempo": 149.96,
+          "danceability": 0.533
+        },
+        {
+          "track_name": "Jitter 0.5 - Original Mix",
+          "artists": "Orbit1",
+          "track_genre": "happy",
+          "energy": 0.999,
+          "valence": 0.0392,
+          "tempo": 179.952,
+          "danceability": 0.432
+        }
+      ]
+    },
+    {
+      "query_id": "numeric_02",
+      "category": "numeric_queries",
+      "query": "我想要能量很高的音樂",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 6.67,
+      "llm_eval_time": 3.68,
+      "total_time": 10.36,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.65,
+        "t_feature_match": 1.0,
+        "t_top3_match": 1.0,
+        "t_top5_match": 1.0,
+        "t_consistency": 0.797,
+        "llm_relevance": 0.9,
+        "llm_semantic": 0.9,
+        "llm_genre": 0.8,
+        "llm_mood": 0.7,
+        "llm_diversity": 0.7,
+        "llm_ranking": 0.8,
+        "llm_satisfaction": 0.8,
+        "llm_average": 0.8,
+        "traditional_score": 0.91,
+        "llm_score": 0.8,
+        "overall_score": 0.833
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.8,
+        "genre_diversity": 0.5,
+        "unique_artists": 8,
+        "unique_genres": 5,
+        "avg_energy": 0.9334,
+        "avg_valence": 0.39470000000000005,
+        "avg_tempo": 156.5482,
+        "avg_danceability": 0.45380000000000004,
+        "std_energy": 0.0384166630513375,
+        "std_valence": 0.16435574221790977,
+        "feature_match": 1.0,
+        "top3_match": 1.0,
+        "top5_match": 1.0,
+        "top10_match": 1.0,
+        "dominant_genre": "hardstyle",
+        "dominant_genre_ratio": 0.4
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 9,
+          "semantic_understanding": 9,
+          "genre_match": 8,
+          "mood_match": 7,
+          "diversity": 7,
+          "ranking": 8,
+          "overall_satisfaction": 8
+        },
+        "best_recommendation": 2,
+        "worst_recommendation": 6,
+        "missing_suggestion": "缺少rock、metal等傳統高能量類型，以及更多mainstream pop/dance音樂",
+        "brief_comment": "很好地理解了高能量需求，所有歌曲能量值都符合標準，類型多樣但可以更廣泛"
+      },
+      "expected_features": {
+        "energy": [
+          0.8,
+          1.0
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "Timeless Worlds - Radio Edit",
+          "artists": "Energyzed",
+          "track_genre": "hardstyle",
+          "energy": 0.92,
+          "valence": 0.163,
+          "tempo": 149.895,
+          "danceability": 0.364
+        },
+        {
+          "track_name": "Other Life",
+          "artists": "Radioactivity",
+          "track_genre": "power-pop",
+          "energy": 0.966,
+          "valence": 0.619,
+          "tempo": 187.175,
+          "danceability": 0.29
+        },
+        {
+          "track_name": "Death Of You - Radio Edit",
+          "artists": "High Voltage",
+          "track_genre": "hardstyle",
+          "energy": 0.932,
+          "valence": 0.344,
+          "tempo": 155.019,
+          "danceability": 0.554
+        },
+        {
+          "track_name": "Locked in My Head",
+          "artists": "Radioactivity",
+          "track_genre": "power-pop",
+          "energy": 0.949,
+          "valence": 0.506,
+          "tempo": 189.929,
+          "danceability": 0.23
+        },
+        {
+          "track_name": "Higher Power",
+          "artists": "Coldplay",
+          "track_genre": "pop",
+          "energy": 0.828,
+          "valence": 0.489,
+          "tempo": 178.032,
+          "danceability": 0.507
+        },
+        {
+          "track_name": "Silent Kill",
+          "artists": "Radioactivity",
+          "track_genre": "power-pop",
+          "energy": 0.967,
+          "valence": 0.639,
+          "tempo": 97.456,
+          "danceability": 0.407
+        },
+        {
+          "track_name": "Energy Drink",
+          "artists": "Virtual Riot",
+          "track_genre": "dubstep",
+          "energy": 0.927,
+          "valence": 0.443,
+          "tempo": 128.029,
+          "danceability": 0.817
+        },
+        {
+          "track_name": "Rapture - Radio Edit",
+          "artists": "Atmozfears;Energyzed",
+          "track_genre": "hardstyle",
+          "energy": 0.941,
+          "valence": 0.166,
+          "tempo": 149.929,
+          "danceability": 0.468
+        },
+        {
+          "track_name": "Underground Energy",
+          "artists": "Scarra",
+          "track_genre": "hardstyle",
+          "energy": 0.963,
+          "valence": 0.236,
+          "tempo": 155.017,
+          "danceability": 0.504
+        },
+        {
+          "track_name": "Lightbringer",
+          "artists": "Far Too Loud",
+          "track_genre": "breakbeat",
+          "energy": 0.941,
+          "valence": 0.342,
+          "tempo": 175.001,
+          "danceability": 0.397
+        }
+      ]
+    },
+    {
+      "query_id": "edge_01",
+      "category": "edge_cases",
+      "query": "隨便推薦一些歌",
+      "model": "anthropic/claude-sonnet-4",
+      "recommend_time": 7.81,
+      "llm_eval_time": 2.9,
+      "total_time": 10.71,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.5,
+        "t_feature_match": 0.7,
+        "t_top3_match": 0.7,
+        "t_top5_match": 0.7,
+        "t_consistency": 0.707,
+        "llm_relevance": 0.6,
+        "llm_semantic": 0.7,
+        "llm_genre": 0.8,
+        "llm_mood": 0.6,
+        "llm_diversity": 0.4,
+        "llm_ranking": 0.5,
+        "llm_satisfaction": 0.5,
+        "llm_average": 0.586,
+        "traditional_score": 0.661,
+        "llm_score": 0.586,
+        "overall_score": 0.608
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.7,
+        "genre_diversity": 0.3,
+        "unique_artists": 7,
+        "unique_genres": 3,
+        "avg_energy": 0.5116,
+        "avg_valence": 0.7666000000000001,
+        "avg_tempo": 121.35449999999999,
+        "avg_danceability": 0.8022,
+        "std_energy": 0.15850186118781065,
+        "std_valence": 0.13418584127992042,
+        "feature_match": 0.7,
+        "top3_match": 0.7,
+        "top5_match": 0.7,
+        "top10_match": 0.7,
+        "dominant_genre": "kids",
+        "dominant_genre_ratio": 0.7
+      },
+      "llm_evaluation": {
+        "scores": {
+          "query_relevance": 6,
+          "semantic_understanding": 7,
+          "genre_match": 8,
+          "mood_match": 6,
+          "diversity": 4,
+          "ranking": 5,
+          "overall_satisfaction": 5
+        },
+        "best_recommendation": 9,
+        "worst_recommendation": 5,
+        "missing_suggestion": "缺少流行音樂、搖滾、電子音樂等主流類型",
+        "brief_comment": "推薦過度集中在kids類型的Shuffle舞曲，多樣性不足"
+      },
+      "expected_features": {},
+      "top_songs": [
+        {
+          "track_name": "The Walmart Shuffle",
+          "artists": "Cupid",
+          "track_genre": "kids",
+          "energy": 0.351,
+          "valence": 0.818,
+          "tempo": 75.996,
+          "danceability": 0.783
+        },
+        {
+          "track_name": "Shuffle",
+          "artists": "Christopher Zondaflex Tyler",
+          "track_genre": "kids",
+          "energy": 0.851,
+          "valence": 0.867,
+          "tempo": 128.987,
+          "danceability": 0.966
+        },
+        {
+          "track_name": "chaos theory",
+          "artists": "small query",
+          "track_genre": "study",
+          "energy": 0.444,
+          "valence": 0.713,
+          "tempo": 168.138,
+          "danceability": 0.721
+        },
+        {
+          "track_name": "Cupid Shuffle (New Style)",
+          "artists": "Cupid",
+          "track_genre": "kids",
+          "energy": 0.38,
+          "valence": 0.961,
+          "tempo": 72.006,
+          "danceability": 0.805
+        },
+        {
+          "track_name": "Cupid Shuffle",
+          "artists": "Cupid",
+          "track_genre": "kids",
+          "energy": 0.582,
+          "valence": 0.861,
+          "tempo": 71.774,
+          "danceability": 0.785
+        },
+        {
+          "track_name": "Cupid Shuffle - Challenge Version",
+          "artists": "Cupid",
+          "track_genre": "kids",
+          "energy": 0.582,
+          "valence": 0.861,
+          "tempo": 71.774,
+          "danceability": 0.785
+        },
+        {
+          "track_name": "So Addictive",
+          "artists": "Matt Large",
+          "track_genre": "study",
+          "energy": 0.557,
+          "valence": 0.536,
+          "tempo": 191.796,
+          "danceability": 0.556
+        },
+        {
+          "track_name": "Cupid Shuffle",
+          "artists": "Line Dances",
+          "track_genre": "kids",
+          "energy": 0.633,
+          "valence": 0.806,
+          "tempo": 143.572,
+          "danceability": 0.883
+        },
+        {
+          "track_name": "Show Me How",
+          "artists": "Men I Trust",
+          "track_genre": "indie",
+          "energy": 0.267,
+          "valence": 0.544,
+          "tempo": 165.99,
+          "danceability": 0.791
+        },
+        {
+          "track_name": "Bikers Shuffle (Short Version)",
+          "artists": "Big Mucci",
+          "track_genre": "kids",
+          "energy": 0.469,
+          "valence": 0.699,
+          "tempo": 123.512,
+          "danceability": 0.947
+        }
+      ]
+    }
+  ]
+}

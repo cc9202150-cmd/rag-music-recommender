@@ -1,0 +1,2015 @@
+{
+  "model": "x-ai/grok-4.1",
+  "test_time": "2025-12-20 08:46:16",
+  "statistics": {
+    "model": "x-ai/grok-4.1",
+    "test_time": "2025-12-20 08:46:16",
+    "total_tests": 13,
+    "successful_tests": 13,
+    "success_rate": 1.0,
+    "avg_recommend_time": 0.09,
+    "avg_llm_eval_time": 0.02,
+    "avg_total_time": 0.11,
+    "avg_t_feature_match": 0.304,
+    "avg_t_top3_match": 0.413,
+    "avg_t_top5_match": 0.377,
+    "avg_t_diversity": 0.619,
+    "avg_t_consistency": 0.631,
+    "avg_llm_relevance": 0.304,
+    "avg_llm_semantic": 0.304,
+    "avg_llm_genre": 0.304,
+    "avg_llm_mood": 0.304,
+    "avg_llm_diversity": 0.619,
+    "avg_llm_ranking": 0.413,
+    "avg_llm_satisfaction": 0.304,
+    "avg_llm_average": 0.304,
+    "avg_traditional_score": 0.432,
+    "avg_llm_score": 0.304,
+    "avg_overall_score": 0.342,
+    "std_overall_score": 0.269,
+    "grade_distribution": {
+      "A+ (≥0.9)": 0,
+      "A (0.8-0.9)": 0,
+      "B (0.7-0.8)": 3,
+      "C (0.6-0.7)": 0,
+      "D (0.5-0.6)": 1,
+      "F (<0.5)": 9
+    },
+    "sample_comments": [],
+    "category_stats": {
+      "artist_queries": {
+        "count": 2,
+        "avg_time": 0.12,
+        "avg_overall": 0.055,
+        "avg_traditional": 0.184,
+        "avg_llm": 0.0
+      },
+      "genre_queries": {
+        "count": 2,
+        "avg_time": 0.12,
+        "avg_overall": 0.052,
+        "avg_traditional": 0.172,
+        "avg_llm": 0.0
+      },
+      "mood_queries": {
+        "count": 4,
+        "avg_time": 0.12,
+        "avg_overall": 0.504,
+        "avg_traditional": 0.563,
+        "avg_llm": 0.479
+      },
+      "activity_queries": {
+        "count": 2,
+        "avg_time": 0.11,
+        "avg_overall": 0.4,
+        "avg_traditional": 0.478,
+        "avg_llm": 0.366
+      },
+      "numeric_queries": {
+        "count": 2,
+        "avg_time": 0.12,
+        "avg_overall": 0.36,
+        "avg_traditional": 0.5,
+        "avg_llm": 0.3
+      },
+      "edge_cases": {
+        "count": 1,
+        "avg_time": 0.1,
+        "avg_overall": 0.701,
+        "avg_traditional": 0.705,
+        "avg_llm": 0.7
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "query_id": "artist_01",
+      "category": "artist_queries",
+      "query": "我想聽 Taylor Swift 的歌",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.12,
+      "llm_eval_time": 0.02,
+      "total_time": 0.14,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.6,
+        "t_feature_match": 0.0,
+        "t_top3_match": 0.0,
+        "t_top5_match": 0.0,
+        "t_consistency": 0.597,
+        "llm_relevance": 0.0,
+        "llm_semantic": 0.0,
+        "llm_genre": 0.0,
+        "llm_mood": 0.0,
+        "llm_diversity": 0.6,
+        "llm_ranking": 0.0,
+        "llm_satisfaction": 0.0,
+        "llm_average": 0.0,
+        "traditional_score": 0.18,
+        "llm_score": 0.0,
+        "overall_score": 0.054
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 0.2,
+        "unique_artists": 10,
+        "unique_genres": 2,
+        "avg_energy": 0.44211999999999996,
+        "avg_valence": 0.36829999999999996,
+        "avg_tempo": 113.3181,
+        "avg_danceability": 0.5572,
+        "std_energy": 0.15527346714748144,
+        "std_valence": 0.24729134639125566,
+        "feature_match": 0.0,
+        "top3_match": 0.0,
+        "top5_match": 0.0,
+        "top10_match": 0.0,
+        "dominant_genre": "mandopop",
+        "dominant_genre_ratio": 0.8
+      },
+      "llm_evaluation": null,
+      "expected_features": {
+        "artist_match": "Taylor Swift"
+      },
+      "top_songs": [
+        {
+          "track_name": "給我一首歌的時間",
+          "artists": "Jay Chou",
+          "track_genre": "mandopop",
+          "energy": 0.635,
+          "valence": 0.519,
+          "tempo": 118.004,
+          "danceability": 0.756
+        },
+        {
+          "track_name": "我們的愛",
+          "artists": "F.I.R.",
+          "track_genre": "mandopop",
+          "energy": 0.646,
+          "valence": 0.135,
+          "tempo": 136.054,
+          "danceability": 0.509
+        },
+        {
+          "track_name": "我的歌",
+          "artists": "Ekin Cheng",
+          "track_genre": "cantopop",
+          "energy": 0.352,
+          "valence": 0.265,
+          "tempo": 75.196,
+          "danceability": 0.661
+        },
+        {
+          "track_name": "我們 - 《後來的我們》電影主題曲",
+          "artists": "Eason Chan",
+          "track_genre": "mandopop",
+          "energy": 0.0962,
+          "valence": 0.201,
+          "tempo": 144.58,
+          "danceability": 0.355
+        },
+        {
+          "track_name": "我的歌声里 (You Exist In My Song)",
+          "artists": "Wanting",
+          "track_genre": "mandopop",
+          "energy": 0.477,
+          "valence": 0.241,
+          "tempo": 137.199,
+          "danceability": 0.475
+        },
+        {
+          "track_name": "愛不由我 (電視劇《親愛的, 熱愛的》插曲)",
+          "artists": "Azora Chin",
+          "track_genre": "mandopop",
+          "energy": 0.377,
+          "valence": 0.356,
+          "tempo": 111.715,
+          "danceability": 0.5
+        },
+        {
+          "track_name": "我們沒有再見",
+          "artists": "Queen Wei",
+          "track_genre": "mandopop",
+          "energy": 0.374,
+          "valence": 0.128,
+          "tempo": 143.96,
+          "danceability": 0.295
+        },
+        {
+          "track_name": "突然的自我",
+          "artists": "Wu Bai",
+          "track_genre": "mandopop",
+          "energy": 0.597,
+          "valence": 0.798,
+          "tempo": 78.502,
+          "danceability": 0.601
+        },
+        {
+          "track_name": "我的背影",
+          "artists": "Tai Chi",
+          "track_genre": "cantopop",
+          "energy": 0.446,
+          "valence": 0.211,
+          "tempo": 118.043,
+          "danceability": 0.664
+        },
+        {
+          "track_name": "我們的歌",
+          "artists": "Leehom Wang",
+          "track_genre": "mandopop",
+          "energy": 0.421,
+          "valence": 0.829,
+          "tempo": 69.928,
+          "danceability": 0.756
+        }
+      ]
+    },
+    {
+      "query_id": "artist_02",
+      "category": "artist_queries",
+      "query": "有沒有 Ed Sheeran 的歌?",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.07,
+      "llm_eval_time": 0.02,
+      "total_time": 0.09,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.6,
+        "t_feature_match": 0.0,
+        "t_top3_match": 0.0,
+        "t_top5_match": 0.0,
+        "t_consistency": 0.676,
+        "llm_relevance": 0.0,
+        "llm_semantic": 0.0,
+        "llm_genre": 0.0,
+        "llm_mood": 0.0,
+        "llm_diversity": 0.6,
+        "llm_ranking": 0.0,
+        "llm_satisfaction": 0.0,
+        "llm_average": 0.0,
+        "traditional_score": 0.188,
+        "llm_score": 0.0,
+        "overall_score": 0.056
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 0.2,
+        "unique_artists": 10,
+        "unique_genres": 2,
+        "avg_energy": 0.4029,
+        "avg_valence": 0.2926,
+        "avg_tempo": 139.6463,
+        "avg_danceability": 0.4702,
+        "std_energy": 0.20219122137224455,
+        "std_valence": 0.12199770489644468,
+        "feature_match": 0.0,
+        "top3_match": 0.0,
+        "top5_match": 0.0,
+        "top10_match": 0.0,
+        "dominant_genre": "cantopop",
+        "dominant_genre_ratio": 0.6
+      },
+      "llm_evaluation": null,
+      "expected_features": {
+        "artist_match": "Ed Sheeran"
+      },
+      "top_songs": [
+        {
+          "track_name": "愛的逃兵 - 電影 \"愛的逃兵\" 歌曲",
+          "artists": "Alan Tam",
+          "track_genre": "cantopop",
+          "energy": 0.211,
+          "valence": 0.238,
+          "tempo": 160.029,
+          "danceability": 0.409
+        },
+        {
+          "track_name": "我的歌",
+          "artists": "Ekin Cheng",
+          "track_genre": "cantopop",
+          "energy": 0.352,
+          "valence": 0.265,
+          "tempo": 75.196,
+          "danceability": 0.661
+        },
+        {
+          "track_name": "我們沒有再見",
+          "artists": "Queen Wei",
+          "track_genre": "mandopop",
+          "energy": 0.374,
+          "valence": 0.128,
+          "tempo": 143.96,
+          "danceability": 0.295
+        },
+        {
+          "track_name": "假如真的再有約會",
+          "artists": "Adason Lo",
+          "track_genre": "cantopop",
+          "energy": 0.303,
+          "valence": 0.266,
+          "tempo": 175.433,
+          "danceability": 0.315
+        },
+        {
+          "track_name": "親愛的你",
+          "artists": "Danny Chan",
+          "track_genre": "cantopop",
+          "energy": 0.4,
+          "valence": 0.513,
+          "tempo": 96.08,
+          "danceability": 0.625
+        },
+        {
+          "track_name": "你被寫在我的歌裡",
+          "artists": "Sodagreen;Ella Chen",
+          "track_genre": "mandopop",
+          "energy": 0.529,
+          "valence": 0.503,
+          "tempo": 203.561,
+          "danceability": 0.35
+        },
+        {
+          "track_name": "如果這是我愛你最好的距離",
+          "artists": "William So",
+          "track_genre": "cantopop",
+          "energy": 0.411,
+          "valence": 0.205,
+          "tempo": 133.802,
+          "danceability": 0.568
+        },
+        {
+          "track_name": "你要的愛",
+          "artists": "Penny Tai",
+          "track_genre": "mandopop",
+          "energy": 0.32,
+          "valence": 0.2,
+          "tempo": 147.99,
+          "danceability": 0.328
+        },
+        {
+          "track_name": "我做的是愛不是夢",
+          "artists": "NICKTHEREAL",
+          "track_genre": "mandopop",
+          "energy": 0.941,
+          "valence": 0.367,
+          "tempo": 123.971,
+          "danceability": 0.612
+        },
+        {
+          "track_name": "我真的受傷了",
+          "artists": "Ivana Wong",
+          "track_genre": "cantopop",
+          "energy": 0.188,
+          "valence": 0.241,
+          "tempo": 136.441,
+          "danceability": 0.539
+        }
+      ]
+    },
+    {
+      "query_id": "genre_01",
+      "category": "genre_queries",
+      "query": "我想聽爵士樂",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.1,
+      "llm_eval_time": 0.02,
+      "total_time": 0.12,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.5,
+        "t_feature_match": 0.0,
+        "t_top3_match": 0.0,
+        "t_top5_match": 0.0,
+        "t_consistency": 0.62,
+        "llm_relevance": 0.0,
+        "llm_semantic": 0.0,
+        "llm_genre": 0.0,
+        "llm_mood": 0.0,
+        "llm_diversity": 0.5,
+        "llm_ranking": 0.0,
+        "llm_satisfaction": 0.0,
+        "llm_average": 0.0,
+        "traditional_score": 0.162,
+        "llm_score": 0.0,
+        "overall_score": 0.049
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.8,
+        "genre_diversity": 0.2,
+        "unique_artists": 8,
+        "unique_genres": 2,
+        "avg_energy": 0.48880000000000007,
+        "avg_valence": 0.36910000000000004,
+        "avg_tempo": 123.9271,
+        "avg_danceability": 0.5668,
+        "std_energy": 0.18112636472915808,
+        "std_valence": 0.19916548395743677,
+        "feature_match": 0.0,
+        "top3_match": 0.0,
+        "top5_match": 0.0,
+        "top10_match": 0.0,
+        "dominant_genre": "mandopop",
+        "dominant_genre_ratio": 0.8
+      },
+      "llm_evaluation": null,
+      "expected_features": {
+        "genre_contains": [
+          "jazz"
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "我們都是這樣長大的",
+          "artists": "Sammi Cheng",
+          "track_genre": "cantopop",
+          "energy": 0.409,
+          "valence": 0.37,
+          "tempo": 159.826,
+          "danceability": 0.427
+        },
+        {
+          "track_name": "法蘭西多士",
+          "artists": "告五人",
+          "track_genre": "mandopop",
+          "energy": 0.639,
+          "valence": 0.762,
+          "tempo": 124.969,
+          "danceability": 0.745
+        },
+        {
+          "track_name": "我還年輕 我還年輕",
+          "artists": "老王樂隊",
+          "track_genre": "mandopop",
+          "energy": 0.561,
+          "valence": 0.453,
+          "tempo": 127.887,
+          "danceability": 0.596
+        },
+        {
+          "track_name": "你还要我怎样",
+          "artists": "Joker Xue",
+          "track_genre": "mandopop",
+          "energy": 0.197,
+          "valence": 0.299,
+          "tempo": 95.529,
+          "danceability": 0.586
+        },
+        {
+          "track_name": "我們沒有再見",
+          "artists": "Queen Wei",
+          "track_genre": "mandopop",
+          "energy": 0.374,
+          "valence": 0.128,
+          "tempo": 143.96,
+          "danceability": 0.295
+        },
+        {
+          "track_name": "我的背影",
+          "artists": "Tai Chi",
+          "track_genre": "cantopop",
+          "energy": 0.446,
+          "valence": 0.211,
+          "tempo": 118.043,
+          "danceability": 0.664
+        },
+        {
+          "track_name": "明天我要嫁給你",
+          "artists": "Wakin Chau",
+          "track_genre": "mandopop",
+          "energy": 0.257,
+          "valence": 0.371,
+          "tempo": 127.076,
+          "danceability": 0.618
+        },
+        {
+          "track_name": "爸我回來了",
+          "artists": "Jay Chou",
+          "track_genre": "mandopop",
+          "energy": 0.639,
+          "valence": 0.342,
+          "tempo": 76.01,
+          "danceability": 0.676
+        },
+        {
+          "track_name": "帶我去找夜生活",
+          "artists": "告五人",
+          "track_genre": "mandopop",
+          "energy": 0.828,
+          "valence": 0.648,
+          "tempo": 128.003,
+          "danceability": 0.571
+        },
+        {
+          "track_name": "我是如此相信",
+          "artists": "Jay Chou",
+          "track_genre": "mandopop",
+          "energy": 0.538,
+          "valence": 0.107,
+          "tempo": 137.968,
+          "danceability": 0.49
+        }
+      ]
+    },
+    {
+      "query_id": "genre_02",
+      "category": "genre_queries",
+      "query": "有什麼好聽的搖滾樂?",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.1,
+      "llm_eval_time": 0.02,
+      "total_time": 0.12,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.55,
+        "t_feature_match": 0.0,
+        "t_top3_match": 0.0,
+        "t_top5_match": 0.0,
+        "t_consistency": 0.707,
+        "llm_relevance": 0.0,
+        "llm_semantic": 0.0,
+        "llm_genre": 0.0,
+        "llm_mood": 0.0,
+        "llm_diversity": 0.55,
+        "llm_ranking": 0.0,
+        "llm_satisfaction": 0.0,
+        "llm_average": 0.0,
+        "traditional_score": 0.181,
+        "llm_score": 0.0,
+        "overall_score": 0.054
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.9,
+        "genre_diversity": 0.2,
+        "unique_artists": 9,
+        "unique_genres": 2,
+        "avg_energy": 0.32482,
+        "avg_valence": 0.3552,
+        "avg_tempo": 124.6069,
+        "avg_danceability": 0.4995,
+        "std_energy": 0.14175969667010438,
+        "std_valence": 0.1511746010413125,
+        "feature_match": 0.0,
+        "top3_match": 0.0,
+        "top5_match": 0.0,
+        "top10_match": 0.0,
+        "dominant_genre": "cantopop",
+        "dominant_genre_ratio": 0.7
+      },
+      "llm_evaluation": null,
+      "expected_features": {
+        "genre_contains": [
+          "rock"
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "吃虧的愛情",
+          "artists": "尤雅",
+          "track_genre": "cantopop",
+          "energy": 0.433,
+          "valence": 0.759,
+          "tempo": 90.583,
+          "danceability": 0.744
+        },
+        {
+          "track_name": "你是我所有的回憶",
+          "artists": "Johnny Yin",
+          "track_genre": "mandopop",
+          "energy": 0.225,
+          "valence": 0.155,
+          "tempo": 95.829,
+          "danceability": 0.47
+        },
+        {
+          "track_name": "我真的受傷了",
+          "artists": "Jacky Cheung",
+          "track_genre": "cantopop",
+          "energy": 0.0762,
+          "valence": 0.371,
+          "tempo": 72.917,
+          "danceability": 0.603
+        },
+        {
+          "track_name": "她來聽我的演唱會",
+          "artists": "Jacky Cheung",
+          "track_genre": "cantopop",
+          "energy": 0.212,
+          "valence": 0.328,
+          "tempo": 124.072,
+          "danceability": 0.695
+        },
+        {
+          "track_name": "有你的城市",
+          "artists": "詹雅雯",
+          "track_genre": "mandopop",
+          "energy": 0.48,
+          "valence": 0.328,
+          "tempo": 84.138,
+          "danceability": 0.379
+        },
+        {
+          "track_name": "你的背包",
+          "artists": "Eason Chan",
+          "track_genre": "cantopop",
+          "energy": 0.554,
+          "valence": 0.334,
+          "tempo": 125.989,
+          "danceability": 0.571
+        },
+        {
+          "track_name": "我真的受傷了",
+          "artists": "Ivana Wong",
+          "track_genre": "cantopop",
+          "energy": 0.188,
+          "valence": 0.241,
+          "tempo": 136.441,
+          "danceability": 0.539
+        },
+        {
+          "track_name": "我們都是這樣長大的",
+          "artists": "Sammi Cheng",
+          "track_genre": "cantopop",
+          "energy": 0.409,
+          "valence": 0.37,
+          "tempo": 159.826,
+          "danceability": 0.427
+        },
+        {
+          "track_name": "愛是我們必經的辛苦",
+          "artists": "Crispy脆樂團",
+          "track_genre": "mandopop",
+          "energy": 0.368,
+          "valence": 0.4,
+          "tempo": 180.841,
+          "danceability": 0.252
+        },
+        {
+          "track_name": "假如真的再有約會",
+          "artists": "Adason Lo",
+          "track_genre": "cantopop",
+          "energy": 0.303,
+          "valence": 0.266,
+          "tempo": 175.433,
+          "danceability": 0.315
+        }
+      ]
+    },
+    {
+      "query_id": "mood_01",
+      "category": "mood_queries",
+      "query": "推薦一些適合運動的音樂",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.08,
+      "llm_eval_time": 0.02,
+      "total_time": 0.1,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.85,
+        "t_feature_match": 0.4,
+        "t_top3_match": 0.0,
+        "t_top5_match": 0.0,
+        "t_consistency": 0.462,
+        "llm_relevance": 0.4,
+        "llm_semantic": 0.4,
+        "llm_genre": 0.4,
+        "llm_mood": 0.4,
+        "llm_diversity": 0.85,
+        "llm_ranking": 0.0,
+        "llm_satisfaction": 0.4,
+        "llm_average": 0.4,
+        "traditional_score": 0.376,
+        "llm_score": 0.4,
+        "overall_score": 0.393
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.9,
+        "genre_diversity": 0.8,
+        "unique_artists": 9,
+        "unique_genres": 8,
+        "avg_energy": 0.51972,
+        "avg_valence": 0.49067999999999995,
+        "avg_tempo": 103.97819999999999,
+        "avg_danceability": 0.5273,
+        "std_energy": 0.2807833071961366,
+        "std_valence": 0.2572548961633189,
+        "feature_match": 0.39999999999999997,
+        "top3_match": 0.0,
+        "top5_match": 0.0,
+        "top10_match": 0.1,
+        "dominant_genre": "mandopop",
+        "dominant_genre_ratio": 0.3
+      },
+      "llm_evaluation": null,
+      "expected_features": {
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "tempo": [
+          120,
+          180
+        ],
+        "danceability": [
+          0.6,
+          1.0
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "独自一人,一起",
+          "artists": "HKE",
+          "track_genre": "club",
+          "energy": 0.412,
+          "valence": 0.0838,
+          "tempo": 59.484,
+          "danceability": 0.127
+        },
+        {
+          "track_name": "我的朋友在那裡",
+          "artists": "風格童星組合",
+          "track_genre": "children",
+          "energy": 0.389,
+          "valence": 0.808,
+          "tempo": 76.888,
+          "danceability": 0.815
+        },
+        {
+          "track_name": "声?",
+          "artists": "はてな",
+          "track_genre": "anime",
+          "energy": 0.964,
+          "valence": 0.584,
+          "tempo": 170.019,
+          "danceability": 0.42
+        },
+        {
+          "track_name": "愛してやまない音楽を",
+          "artists": "andymori",
+          "track_genre": "garage",
+          "energy": 0.825,
+          "valence": 0.822,
+          "tempo": 103.58,
+          "danceability": 0.439
+        },
+        {
+          "track_name": "往事就是我的安慰",
+          "artists": "音樂磁場",
+          "track_genre": "mandopop",
+          "energy": 0.318,
+          "valence": 0.158,
+          "tempo": 116.994,
+          "danceability": 0.603
+        },
+        {
+          "track_name": "我真的受傷了",
+          "artists": "Jacky Cheung",
+          "track_genre": "mandopop",
+          "energy": 0.0762,
+          "valence": 0.371,
+          "tempo": 72.917,
+          "danceability": 0.603
+        },
+        {
+          "track_name": "她來聽我的演唱會",
+          "artists": "Jacky Cheung",
+          "track_genre": "mandopop",
+          "energy": 0.212,
+          "valence": 0.328,
+          "tempo": 124.072,
+          "danceability": 0.695
+        },
+        {
+          "track_name": "深秋的祝褔",
+          "artists": "Wu Bai",
+          "track_genre": "singer-songwriter",
+          "energy": 0.448,
+          "valence": 0.338,
+          "tempo": 80.754,
+          "danceability": 0.556
+        },
+        {
+          "track_name": "木枯しに抱かれて",
+          "artists": "Kyoko Koizumi",
+          "track_genre": "techno",
+          "energy": 0.779,
+          "valence": 0.641,
+          "tempo": 113.82,
+          "danceability": 0.64
+        },
+        {
+          "track_name": "讓我搭一班會爆炸的飛機",
+          "artists": "my little airport",
+          "track_genre": "cantopop",
+          "energy": 0.774,
+          "valence": 0.773,
+          "tempo": 121.254,
+          "danceability": 0.375
+        }
+      ]
+    },
+    {
+      "query_id": "mood_02",
+      "category": "mood_queries",
+      "query": "我想聽放鬆的歌",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.11,
+      "llm_eval_time": 0.02,
+      "total_time": 0.13,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.6,
+        "t_feature_match": 0.4,
+        "t_top3_match": 1.0,
+        "t_top5_match": 0.8,
+        "t_consistency": 0.587,
+        "llm_relevance": 0.4,
+        "llm_semantic": 0.4,
+        "llm_genre": 0.4,
+        "llm_mood": 0.4,
+        "llm_diversity": 0.6,
+        "llm_ranking": 1.0,
+        "llm_satisfaction": 0.4,
+        "llm_average": 0.4,
+        "traditional_score": 0.639,
+        "llm_score": 0.4,
+        "overall_score": 0.472
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 0.2,
+        "unique_artists": 10,
+        "unique_genres": 2,
+        "avg_energy": 0.49352,
+        "avg_valence": 0.40099999999999997,
+        "avg_tempo": 112.23209999999999,
+        "avg_danceability": 0.5416,
+        "std_energy": 0.18060108969770922,
+        "std_valence": 0.23249989247309344,
+        "feature_match": 0.4,
+        "top3_match": 1.0,
+        "top5_match": 0.8,
+        "top10_match": 0.8,
+        "dominant_genre": "mandopop",
+        "dominant_genre_ratio": 0.9
+      },
+      "llm_evaluation": null,
+      "expected_features": {
+        "energy": [
+          0.0,
+          0.5
+        ],
+        "valence": [
+          0.3,
+          0.7
+        ],
+        "acousticness": [
+          0.3,
+          1.0
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "給我一首歌的時間",
+          "artists": "Jay Chou",
+          "track_genre": "mandopop",
+          "energy": 0.635,
+          "valence": 0.519,
+          "tempo": 118.004,
+          "danceability": 0.756
+        },
+        {
+          "track_name": "我們的歌",
+          "artists": "Leehom Wang",
+          "track_genre": "mandopop",
+          "energy": 0.421,
+          "valence": 0.829,
+          "tempo": 69.928,
+          "danceability": 0.756
+        },
+        {
+          "track_name": "我的歌",
+          "artists": "Ekin Cheng",
+          "track_genre": "cantopop",
+          "energy": 0.352,
+          "valence": 0.265,
+          "tempo": 75.196,
+          "danceability": 0.661
+        },
+        {
+          "track_name": "突然的自我",
+          "artists": "Wu Bai",
+          "track_genre": "mandopop",
+          "energy": 0.597,
+          "valence": 0.798,
+          "tempo": 78.502,
+          "danceability": 0.601
+        },
+        {
+          "track_name": "我的秘密 (MySecret)",
+          "artists": "G.E.M.",
+          "track_genre": "mandopop",
+          "energy": 0.741,
+          "valence": 0.397,
+          "tempo": 104.006,
+          "danceability": 0.563
+        },
+        {
+          "track_name": "我們的愛",
+          "artists": "F.I.R.",
+          "track_genre": "mandopop",
+          "energy": 0.646,
+          "valence": 0.135,
+          "tempo": 136.054,
+          "danceability": 0.509
+        },
+        {
+          "track_name": "後來的我們",
+          "artists": "Mayday",
+          "track_genre": "mandopop",
+          "energy": 0.602,
+          "valence": 0.225,
+          "tempo": 78.011,
+          "danceability": 0.488
+        },
+        {
+          "track_name": "我的歌声里 (You Exist In My Song)",
+          "artists": "Wanting",
+          "track_genre": "mandopop",
+          "energy": 0.477,
+          "valence": 0.241,
+          "tempo": 137.199,
+          "danceability": 0.475
+        },
+        {
+          "track_name": "我們 - 《後來的我們》電影主題曲",
+          "artists": "Eason Chan",
+          "track_genre": "mandopop",
+          "energy": 0.0962,
+          "valence": 0.201,
+          "tempo": 144.58,
+          "danceability": 0.355
+        },
+        {
+          "track_name": "愛是我們必經的辛苦",
+          "artists": "Crispy脆樂團",
+          "track_genre": "mandopop",
+          "energy": 0.368,
+          "valence": 0.4,
+          "tempo": 180.841,
+          "danceability": 0.252
+        }
+      ]
+    },
+    {
+      "query_id": "mood_03",
+      "category": "mood_queries",
+      "query": "找一些悲傷的歌曲",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.09,
+      "llm_eval_time": 0.02,
+      "total_time": 0.11,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.6,
+        "t_feature_match": 0.75,
+        "t_top3_match": 1.0,
+        "t_top5_match": 1.0,
+        "t_consistency": 0.662,
+        "llm_relevance": 0.75,
+        "llm_semantic": 0.75,
+        "llm_genre": 0.75,
+        "llm_mood": 0.75,
+        "llm_diversity": 0.6,
+        "llm_ranking": 1.0,
+        "llm_satisfaction": 0.75,
+        "llm_average": 0.75,
+        "traditional_score": 0.786,
+        "llm_score": 0.75,
+        "overall_score": 0.761
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 0.2,
+        "unique_artists": 10,
+        "unique_genres": 2,
+        "avg_energy": 0.39722,
+        "avg_valence": 0.29400000000000004,
+        "avg_tempo": 143.69,
+        "avg_danceability": 0.5019,
+        "std_energy": 0.2043279608864142,
+        "std_valence": 0.1335417537701224,
+        "feature_match": 0.75,
+        "top3_match": 1.0,
+        "top5_match": 1.0,
+        "top10_match": 1.0,
+        "dominant_genre": "mandopop",
+        "dominant_genre_ratio": 0.9
+      },
+      "llm_evaluation": null,
+      "expected_features": {
+        "valence": [
+          0.0,
+          0.4
+        ],
+        "energy": [
+          0.0,
+          0.6
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "給我一首歌的時間",
+          "artists": "Jay Chou",
+          "track_genre": "mandopop",
+          "energy": 0.635,
+          "valence": 0.519,
+          "tempo": 118.004,
+          "danceability": 0.756
+        },
+        {
+          "track_name": "愛了很久的朋友(電影「後來的我們」插曲)",
+          "artists": "Hebe Tien",
+          "track_genre": "mandopop",
+          "energy": 0.334,
+          "valence": 0.137,
+          "tempo": 130.637,
+          "danceability": 0.36
+        },
+        {
+          "track_name": "唯一 (三立/台視戲劇《戀愛是科學》插曲)",
+          "artists": "告五人",
+          "track_genre": "mandopop",
+          "energy": 0.103,
+          "valence": 0.21,
+          "tempo": 140.595,
+          "danceability": 0.485
+        },
+        {
+          "track_name": "我們 - 《後來的我們》電影主題曲",
+          "artists": "Eason Chan",
+          "track_genre": "mandopop",
+          "energy": 0.0962,
+          "valence": 0.201,
+          "tempo": 144.58,
+          "danceability": 0.355
+        },
+        {
+          "track_name": "愛的逃兵 - 電影 \"愛的逃兵\" 歌曲",
+          "artists": "Alan Tam",
+          "track_genre": "cantopop",
+          "energy": 0.211,
+          "valence": 0.238,
+          "tempo": 160.029,
+          "danceability": 0.409
+        },
+        {
+          "track_name": "我現在會好好的 - TVBS「女力報到愛的故事」片尾曲",
+          "artists": "陳威全;Danny Koo",
+          "track_genre": "mandopop",
+          "energy": 0.479,
+          "valence": 0.326,
+          "tempo": 135.851,
+          "danceability": 0.603
+        },
+        {
+          "track_name": "你被寫在我的歌裡",
+          "artists": "Sodagreen;Ella Chen",
+          "track_genre": "mandopop",
+          "energy": 0.529,
+          "valence": 0.503,
+          "tempo": 203.561,
+          "danceability": 0.35
+        },
+        {
+          "track_name": "不對稱的愛情 (主題曲)",
+          "artists": "劉嘉慧",
+          "track_genre": "mandopop",
+          "energy": 0.594,
+          "valence": 0.222,
+          "tempo": 149.826,
+          "danceability": 0.507
+        },
+        {
+          "track_name": "我可以不在乎的你 (電視劇《親愛的, 熱愛的》插曲)",
+          "artists": "Kimberley Chen",
+          "track_genre": "mandopop",
+          "energy": 0.318,
+          "valence": 0.161,
+          "tempo": 119.7,
+          "danceability": 0.502
+        },
+        {
+          "track_name": "錯了 (網劇《不會戀愛的我們》插曲)",
+          "artists": "Young",
+          "track_genre": "mandopop",
+          "energy": 0.673,
+          "valence": 0.423,
+          "tempo": 134.117,
+          "danceability": 0.692
+        }
+      ]
+    },
+    {
+      "query_id": "mood_04",
+      "category": "mood_queries",
+      "query": "適合清晨散步的歌",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.1,
+      "llm_eval_time": 0.02,
+      "total_time": 0.12,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.7,
+        "t_feature_match": 0.367,
+        "t_top3_match": 0.333,
+        "t_top5_match": 0.2,
+        "t_consistency": 0.632,
+        "llm_relevance": 0.367,
+        "llm_semantic": 0.367,
+        "llm_genre": 0.367,
+        "llm_mood": 0.367,
+        "llm_diversity": 0.7,
+        "llm_ranking": 0.333,
+        "llm_satisfaction": 0.367,
+        "llm_average": 0.367,
+        "traditional_score": 0.45,
+        "llm_score": 0.367,
+        "overall_score": 0.392
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 0.4,
+        "unique_artists": 10,
+        "unique_genres": 4,
+        "avg_energy": 0.42802000000000007,
+        "avg_valence": 0.40449999999999997,
+        "avg_tempo": 121.2805,
+        "avg_danceability": 0.5596,
+        "std_energy": 0.1683393109169691,
+        "std_valence": 0.19933853114739258,
+        "feature_match": 0.36666666666666664,
+        "top3_match": 0.3333333333333333,
+        "top5_match": 0.2,
+        "top10_match": 0.4,
+        "dominant_genre": "mandopop",
+        "dominant_genre_ratio": 0.7
+      },
+      "llm_evaluation": null,
+      "expected_features": {
+        "energy": [
+          0.3,
+          0.6
+        ],
+        "tempo": [
+          90,
+          120
+        ],
+        "valence": [
+          0.5,
+          0.8
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "我的朋友在那裡",
+          "artists": "風格童星組合",
+          "track_genre": "children",
+          "energy": 0.389,
+          "valence": 0.808,
+          "tempo": 76.888,
+          "danceability": 0.815
+        },
+        {
+          "track_name": "這款的情愛",
+          "artists": "楊宗憲",
+          "track_genre": "mandopop",
+          "energy": 0.442,
+          "valence": 0.314,
+          "tempo": 139.844,
+          "danceability": 0.401
+        },
+        {
+          "track_name": "往事就是我的安慰",
+          "artists": "音樂磁場",
+          "track_genre": "mandopop",
+          "energy": 0.318,
+          "valence": 0.158,
+          "tempo": 116.994,
+          "danceability": 0.603
+        },
+        {
+          "track_name": "我真的受傷了",
+          "artists": "Jacky Cheung",
+          "track_genre": "mandopop",
+          "energy": 0.0762,
+          "valence": 0.371,
+          "tempo": 72.917,
+          "danceability": 0.603
+        },
+        {
+          "track_name": "深秋的祝褔",
+          "artists": "Wu Bai",
+          "track_genre": "singer-songwriter",
+          "energy": 0.448,
+          "valence": 0.338,
+          "tempo": 80.754,
+          "danceability": 0.556
+        },
+        {
+          "track_name": "親愛的那不是愛情",
+          "artists": "Angela Chang",
+          "track_genre": "mandopop",
+          "energy": 0.588,
+          "valence": 0.331,
+          "tempo": 149.852,
+          "danceability": 0.549
+        },
+        {
+          "track_name": "愛是我們必經的辛苦",
+          "artists": "Crispy脆樂團",
+          "track_genre": "mandopop",
+          "energy": 0.368,
+          "valence": 0.4,
+          "tempo": 180.841,
+          "danceability": 0.252
+        },
+        {
+          "track_name": "給我一首歌的時間",
+          "artists": "Jay Chou",
+          "track_genre": "mandopop",
+          "energy": 0.635,
+          "valence": 0.519,
+          "tempo": 118.004,
+          "danceability": 0.756
+        },
+        {
+          "track_name": "愛了很久的朋友(電影「後來的我們」插曲)",
+          "artists": "Hebe Tien",
+          "track_genre": "mandopop",
+          "energy": 0.334,
+          "valence": 0.137,
+          "tempo": 130.637,
+          "danceability": 0.36
+        },
+        {
+          "track_name": "完美的生活 - (劇集 \"愛.回家之八時入席\" 主題曲)",
+          "artists": "Jinny Ng",
+          "track_genre": "cantopop",
+          "energy": 0.682,
+          "valence": 0.669,
+          "tempo": 146.074,
+          "danceability": 0.701
+        }
+      ]
+    },
+    {
+      "query_id": "activity_01",
+      "category": "activity_queries",
+      "query": "我需要專注工作的背景音樂",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.09,
+      "llm_eval_time": 0.02,
+      "total_time": 0.11,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.55,
+        "t_feature_match": 0.7,
+        "t_top3_match": 1.0,
+        "t_top5_match": 1.0,
+        "t_consistency": 0.663,
+        "llm_relevance": 0.7,
+        "llm_semantic": 0.7,
+        "llm_genre": 0.7,
+        "llm_mood": 0.7,
+        "llm_diversity": 0.55,
+        "llm_ranking": 1.0,
+        "llm_satisfaction": 0.7,
+        "llm_average": 0.7,
+        "traditional_score": 0.756,
+        "llm_score": 0.7,
+        "overall_score": 0.717
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 0.1,
+        "unique_artists": 10,
+        "unique_genres": 1,
+        "avg_energy": 0.44190000000000007,
+        "avg_valence": 0.376,
+        "avg_tempo": 104.36750000000002,
+        "avg_danceability": 0.5161,
+        "std_energy": 0.1374499545289121,
+        "std_valence": 0.1995540027160568,
+        "feature_match": 0.7,
+        "top3_match": 1.0,
+        "top5_match": 1.0,
+        "top10_match": 1.0,
+        "dominant_genre": "mandopop",
+        "dominant_genre_ratio": 1.0
+      },
+      "llm_evaluation": null,
+      "expected_features": {
+        "energy": [
+          0.3,
+          0.6
+        ],
+        "speechiness": [
+          0.0,
+          0.3
+        ],
+        "instrumentalness": [
+          0.5,
+          1.0
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "你是我所有的回憶",
+          "artists": "Johnny Yin",
+          "track_genre": "mandopop",
+          "energy": 0.225,
+          "valence": 0.155,
+          "tempo": 95.829,
+          "danceability": 0.47
+        },
+        {
+          "track_name": "我會好好的",
+          "artists": "Cyndi Wang",
+          "track_genre": "mandopop",
+          "energy": 0.574,
+          "valence": 0.463,
+          "tempo": 131.017,
+          "danceability": 0.554
+        },
+        {
+          "track_name": "愛是我們必經的辛苦",
+          "artists": "Crispy脆樂團",
+          "track_genre": "mandopop",
+          "energy": 0.368,
+          "valence": 0.4,
+          "tempo": 180.841,
+          "danceability": 0.252
+        },
+        {
+          "track_name": "我就想你",
+          "artists": "理想混蛋",
+          "track_genre": "mandopop",
+          "energy": 0.462,
+          "valence": 0.585,
+          "tempo": 82.513,
+          "danceability": 0.501
+        },
+        {
+          "track_name": "突然的自我",
+          "artists": "Wu Bai",
+          "track_genre": "mandopop",
+          "energy": 0.597,
+          "valence": 0.798,
+          "tempo": 78.502,
+          "danceability": 0.601
+        },
+        {
+          "track_name": "是什麼讓我遇見這樣的你",
+          "artists": "Ann Bai",
+          "track_genre": "mandopop",
+          "energy": 0.291,
+          "valence": 0.253,
+          "tempo": 78.692,
+          "danceability": 0.455
+        },
+        {
+          "track_name": "爸我回來了",
+          "artists": "Jay Chou",
+          "track_genre": "mandopop",
+          "energy": 0.639,
+          "valence": 0.342,
+          "tempo": 76.01,
+          "danceability": 0.676
+        },
+        {
+          "track_name": "愛我的時候",
+          "artists": "Eric Chou;單依純",
+          "track_genre": "mandopop",
+          "energy": 0.384,
+          "valence": 0.153,
+          "tempo": 75.39,
+          "danceability": 0.453
+        },
+        {
+          "track_name": "往事就是我的安慰",
+          "artists": "音樂磁場",
+          "track_genre": "mandopop",
+          "energy": 0.318,
+          "valence": 0.158,
+          "tempo": 116.994,
+          "danceability": 0.603
+        },
+        {
+          "track_name": "我還年輕 我還年輕",
+          "artists": "老王樂隊",
+          "track_genre": "mandopop",
+          "energy": 0.561,
+          "valence": 0.453,
+          "tempo": 127.887,
+          "danceability": 0.596
+        }
+      ]
+    },
+    {
+      "query_id": "activity_02",
+      "category": "activity_queries",
+      "query": "派對音樂推薦",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.08,
+      "llm_eval_time": 0.03,
+      "total_time": 0.11,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.55,
+        "t_feature_match": 0.033,
+        "t_top3_match": 0.0,
+        "t_top5_match": 0.0,
+        "t_consistency": 0.755,
+        "llm_relevance": 0.033,
+        "llm_semantic": 0.033,
+        "llm_genre": 0.033,
+        "llm_mood": 0.033,
+        "llm_diversity": 0.55,
+        "llm_ranking": 0.0,
+        "llm_satisfaction": 0.033,
+        "llm_average": 0.033,
+        "traditional_score": 0.199,
+        "llm_score": 0.033,
+        "overall_score": 0.083
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 0.9,
+        "genre_diversity": 0.2,
+        "unique_artists": 9,
+        "unique_genres": 2,
+        "avg_energy": 0.4716,
+        "avg_valence": 0.4286,
+        "avg_tempo": 107.80730000000001,
+        "avg_danceability": 0.49700000000000005,
+        "std_energy": 0.11280797844124325,
+        "std_valence": 0.13198499914763043,
+        "feature_match": 0.03333333333333333,
+        "top3_match": 0.0,
+        "top5_match": 0.0,
+        "top10_match": 0.0,
+        "dominant_genre": "mandopop",
+        "dominant_genre_ratio": 0.7
+      },
+      "llm_evaluation": null,
+      "expected_features": {
+        "energy": [
+          0.7,
+          1.0
+        ],
+        "danceability": [
+          0.7,
+          1.0
+        ],
+        "valence": [
+          0.6,
+          1.0
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "為什麼",
+          "artists": "盧業瑂",
+          "track_genre": "cantopop",
+          "energy": 0.265,
+          "valence": 0.304,
+          "tempo": 105.811,
+          "danceability": 0.595
+        },
+        {
+          "track_name": "紅燭淚",
+          "artists": "柳影虹",
+          "track_genre": "cantopop",
+          "energy": 0.464,
+          "valence": 0.68,
+          "tempo": 80.306,
+          "danceability": 0.299
+        },
+        {
+          "track_name": "你說過",
+          "artists": "黃仲崑",
+          "track_genre": "mandopop",
+          "energy": 0.508,
+          "valence": 0.411,
+          "tempo": 109.653,
+          "danceability": 0.585
+        },
+        {
+          "track_name": "牽掛",
+          "artists": "黃仲崑",
+          "track_genre": "mandopop",
+          "energy": 0.512,
+          "valence": 0.336,
+          "tempo": 77.184,
+          "danceability": 0.464
+        },
+        {
+          "track_name": "忽然很想你",
+          "artists": "許慧欣",
+          "track_genre": "mandopop",
+          "energy": 0.687,
+          "valence": 0.454,
+          "tempo": 136.201,
+          "danceability": 0.548
+        },
+        {
+          "track_name": "茫茫到深更",
+          "artists": "許景淳",
+          "track_genre": "mandopop",
+          "energy": 0.301,
+          "valence": 0.188,
+          "tempo": 135.382,
+          "danceability": 0.511
+        },
+        {
+          "track_name": "突然好想你",
+          "artists": "Mayday",
+          "track_genre": "mandopop",
+          "energy": 0.465,
+          "valence": 0.409,
+          "tempo": 140.112,
+          "danceability": 0.462
+        },
+        {
+          "track_name": "我就想你",
+          "artists": "理想混蛋",
+          "track_genre": "mandopop",
+          "energy": 0.462,
+          "valence": 0.585,
+          "tempo": 82.513,
+          "danceability": 0.501
+        },
+        {
+          "track_name": "每日懷念你",
+          "artists": "朱咪咪",
+          "track_genre": "cantopop",
+          "energy": 0.527,
+          "valence": 0.485,
+          "tempo": 95.034,
+          "danceability": 0.445
+        },
+        {
+          "track_name": "情難枕",
+          "artists": "邰正宵",
+          "track_genre": "mandopop",
+          "energy": 0.525,
+          "valence": 0.434,
+          "tempo": 115.877,
+          "danceability": 0.56
+        }
+      ]
+    },
+    {
+      "query_id": "numeric_01",
+      "category": "numeric_queries",
+      "query": "找一些節奏快的歌，BPM 要在 140 以上",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.08,
+      "llm_eval_time": 0.02,
+      "total_time": 0.11,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.55,
+        "t_feature_match": 0.5,
+        "t_top3_match": 1.0,
+        "t_top5_match": 1.0,
+        "t_consistency": 0.634,
+        "llm_relevance": 0.5,
+        "llm_semantic": 0.5,
+        "llm_genre": 0.5,
+        "llm_mood": 0.5,
+        "llm_diversity": 0.55,
+        "llm_ranking": 1.0,
+        "llm_satisfaction": 0.5,
+        "llm_average": 0.5,
+        "traditional_score": 0.673,
+        "llm_score": 0.5,
+        "overall_score": 0.552
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 0.1,
+        "unique_artists": 10,
+        "unique_genres": 1,
+        "avg_energy": 0.39312,
+        "avg_valence": 0.3934,
+        "avg_tempo": 133.7671,
+        "avg_danceability": 0.48650000000000004,
+        "std_energy": 0.18594625460062378,
+        "std_valence": 0.1804362491297134,
+        "feature_match": 0.5,
+        "top3_match": 1.0,
+        "top5_match": 1.0,
+        "top10_match": 1.0,
+        "dominant_genre": "mandopop",
+        "dominant_genre_ratio": 1.0
+      },
+      "llm_evaluation": null,
+      "expected_features": {
+        "tempo": [
+          140,
+          200
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "給我一首歌的時間",
+          "artists": "Jay Chou",
+          "track_genre": "mandopop",
+          "energy": 0.635,
+          "valence": 0.519,
+          "tempo": 118.004,
+          "danceability": 0.756
+        },
+        {
+          "track_name": "你被寫在我的歌裡",
+          "artists": "Sodagreen;Ella Chen",
+          "track_genre": "mandopop",
+          "energy": 0.529,
+          "valence": 0.503,
+          "tempo": 203.561,
+          "danceability": 0.35
+        },
+        {
+          "track_name": "我們 - 《後來的我們》電影主題曲",
+          "artists": "Eason Chan",
+          "track_genre": "mandopop",
+          "energy": 0.0962,
+          "valence": 0.201,
+          "tempo": 144.58,
+          "danceability": 0.355
+        },
+        {
+          "track_name": "唯一 (三立/台視戲劇《戀愛是科學》插曲)",
+          "artists": "告五人",
+          "track_genre": "mandopop",
+          "energy": 0.103,
+          "valence": 0.21,
+          "tempo": 140.595,
+          "danceability": 0.485
+        },
+        {
+          "track_name": "愛是我們必經的辛苦",
+          "artists": "Crispy脆樂團",
+          "track_genre": "mandopop",
+          "energy": 0.368,
+          "valence": 0.4,
+          "tempo": 180.841,
+          "danceability": 0.252
+        },
+        {
+          "track_name": "你愛上的我",
+          "artists": "Z-Chen",
+          "track_genre": "mandopop",
+          "energy": 0.335,
+          "valence": 0.496,
+          "tempo": 93.052,
+          "danceability": 0.582
+        },
+        {
+          "track_name": "不對稱的愛情 (主題曲)",
+          "artists": "劉嘉慧",
+          "track_genre": "mandopop",
+          "energy": 0.594,
+          "valence": 0.222,
+          "tempo": 149.826,
+          "danceability": 0.507
+        },
+        {
+          "track_name": "是什麼讓我遇見這樣的你",
+          "artists": "Ann Bai",
+          "track_genre": "mandopop",
+          "energy": 0.291,
+          "valence": 0.253,
+          "tempo": 78.692,
+          "danceability": 0.455
+        },
+        {
+          "track_name": "突然的自我",
+          "artists": "Wu Bai",
+          "track_genre": "mandopop",
+          "energy": 0.597,
+          "valence": 0.798,
+          "tempo": 78.502,
+          "danceability": 0.601
+        },
+        {
+          "track_name": "真的傻 (電影《一吻定情》追愛版主題曲)",
+          "artists": "LaLa Hsu",
+          "track_genre": "mandopop",
+          "energy": 0.383,
+          "valence": 0.332,
+          "tempo": 150.018,
+          "danceability": 0.522
+        }
+      ]
+    },
+    {
+      "query_id": "numeric_02",
+      "category": "numeric_queries",
+      "query": "我想要能量很高的音樂",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.1,
+      "llm_eval_time": 0.02,
+      "total_time": 0.12,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.65,
+        "t_feature_match": 0.1,
+        "t_top3_match": 0.333,
+        "t_top5_match": 0.2,
+        "t_consistency": 0.559,
+        "llm_relevance": 0.1,
+        "llm_semantic": 0.1,
+        "llm_genre": 0.1,
+        "llm_mood": 0.1,
+        "llm_diversity": 0.65,
+        "llm_ranking": 0.333,
+        "llm_satisfaction": 0.1,
+        "llm_average": 0.1,
+        "traditional_score": 0.326,
+        "llm_score": 0.1,
+        "overall_score": 0.168
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 0.3,
+        "unique_artists": 10,
+        "unique_genres": 3,
+        "avg_energy": 0.43022,
+        "avg_valence": 0.31910000000000005,
+        "avg_tempo": 106.4408,
+        "avg_danceability": 0.5530999999999999,
+        "std_energy": 0.24528513122486656,
+        "std_valence": 0.19538907338948103,
+        "feature_match": 0.1,
+        "top3_match": 0.3333333333333333,
+        "top5_match": 0.2,
+        "top10_match": 0.1,
+        "dominant_genre": "mandopop",
+        "dominant_genre_ratio": 0.5
+      },
+      "llm_evaluation": null,
+      "expected_features": {
+        "energy": [
+          0.8,
+          1.0
+        ]
+      },
+      "top_songs": [
+        {
+          "track_name": "最高かよ",
+          "artists": "HKT48",
+          "track_genre": "j-idol",
+          "energy": 0.971,
+          "valence": 0.182,
+          "tempo": 90.083,
+          "danceability": 0.422
+        },
+        {
+          "track_name": "我的眼睛在下雨",
+          "artists": "李茂山",
+          "track_genre": "mandopop",
+          "energy": 0.437,
+          "valence": 0.186,
+          "tempo": 77.769,
+          "danceability": 0.446
+        },
+        {
+          "track_name": "你是我所有的回憶",
+          "artists": "Johnny Yin",
+          "track_genre": "mandopop",
+          "energy": 0.225,
+          "valence": 0.155,
+          "tempo": 95.829,
+          "danceability": 0.47
+        },
+        {
+          "track_name": "突然的自我",
+          "artists": "Wu Bai",
+          "track_genre": "mandopop",
+          "energy": 0.597,
+          "valence": 0.798,
+          "tempo": 78.502,
+          "danceability": 0.601
+        },
+        {
+          "track_name": "我真的受傷了",
+          "artists": "Jacky Cheung",
+          "track_genre": "cantopop",
+          "energy": 0.0762,
+          "valence": 0.371,
+          "tempo": 72.917,
+          "danceability": 0.603
+        },
+        {
+          "track_name": "我真的受傷了",
+          "artists": "Ivana Wong",
+          "track_genre": "cantopop",
+          "energy": 0.188,
+          "valence": 0.241,
+          "tempo": 136.441,
+          "danceability": 0.539
+        },
+        {
+          "track_name": "給我一首歌的時間",
+          "artists": "Jay Chou",
+          "track_genre": "mandopop",
+          "energy": 0.635,
+          "valence": 0.519,
+          "tempo": 118.004,
+          "danceability": 0.756
+        },
+        {
+          "track_name": "我的背影",
+          "artists": "Tai Chi",
+          "track_genre": "cantopop",
+          "energy": 0.446,
+          "valence": 0.211,
+          "tempo": 118.043,
+          "danceability": 0.664
+        },
+        {
+          "track_name": "往事就是我的安慰",
+          "artists": "音樂磁場",
+          "track_genre": "mandopop",
+          "energy": 0.318,
+          "valence": 0.158,
+          "tempo": 116.994,
+          "danceability": 0.603
+        },
+        {
+          "track_name": "我們都是這樣長大的",
+          "artists": "Sammi Cheng",
+          "track_genre": "cantopop",
+          "energy": 0.409,
+          "valence": 0.37,
+          "tempo": 159.826,
+          "danceability": 0.427
+        }
+      ]
+    },
+    {
+      "query_id": "edge_01",
+      "category": "edge_cases",
+      "query": "隨便推薦一些歌",
+      "model": "x-ai/grok-4.1",
+      "recommend_time": 0.08,
+      "llm_eval_time": 0.02,
+      "total_time": 0.1,
+      "song_count": 10,
+      "metrics": {
+        "t_diversity": 0.75,
+        "t_feature_match": 0.7,
+        "t_top3_match": 0.7,
+        "t_top5_match": 0.7,
+        "t_consistency": 0.647,
+        "llm_relevance": 0.7,
+        "llm_semantic": 0.7,
+        "llm_genre": 0.7,
+        "llm_mood": 0.7,
+        "llm_diversity": 0.75,
+        "llm_ranking": 0.7,
+        "llm_satisfaction": 0.7,
+        "llm_average": 0.7,
+        "traditional_score": 0.705,
+        "llm_score": 0.7,
+        "overall_score": 0.701
+      },
+      "traditional_metrics": {
+        "has_duplicates": false,
+        "artist_diversity": 1.0,
+        "genre_diversity": 0.5,
+        "unique_artists": 10,
+        "unique_genres": 5,
+        "avg_energy": 0.43879999999999997,
+        "avg_valence": 0.30418,
+        "avg_tempo": 108.71279999999999,
+        "avg_danceability": 0.528,
+        "std_energy": 0.149289517381496,
+        "std_valence": 0.20406903635779736,
+        "feature_match": 0.7,
+        "top3_match": 0.7,
+        "top5_match": 0.7,
+        "top10_match": 0.7,
+        "dominant_genre": "mandopop",
+        "dominant_genre_ratio": 0.6
+      },
+      "llm_evaluation": null,
+      "expected_features": {},
+      "top_songs": [
+        {
+          "track_name": "独自一人,一起",
+          "artists": "HKE",
+          "track_genre": "club",
+          "energy": 0.412,
+          "valence": 0.0838,
+          "tempo": 59.484,
+          "danceability": 0.127
+        },
+        {
+          "track_name": "再說一次. 我愛你",
+          "artists": "Andy Lau",
+          "track_genre": "cantopop",
+          "energy": 0.294,
+          "valence": 0.245,
+          "tempo": 127.984,
+          "danceability": 0.51
+        },
+        {
+          "track_name": "唯一 (三立/台視戲劇《戀愛是科學》插曲)",
+          "artists": "告五人",
+          "track_genre": "mandopop",
+          "energy": 0.103,
+          "valence": 0.21,
+          "tempo": 140.595,
+          "danceability": 0.485
+        },
+        {
+          "track_name": "給我一個理由忘記",
+          "artists": "A-Lin",
+          "track_genre": "mandopop",
+          "energy": 0.512,
+          "valence": 0.197,
+          "tempo": 133.175,
+          "danceability": 0.399
+        },
+        {
+          "track_name": "他一定很愛你",
+          "artists": "A-do",
+          "track_genre": "mandopop",
+          "energy": 0.507,
+          "valence": 0.151,
+          "tempo": 101.943,
+          "danceability": 0.589
+        },
+        {
+          "track_name": "給我一首歌的時間",
+          "artists": "Jay Chou",
+          "track_genre": "mandopop",
+          "energy": 0.635,
+          "valence": 0.519,
+          "tempo": 118.004,
+          "danceability": 0.756
+        },
+        {
+          "track_name": "當我們一起走過",
+          "artists": "Sodagreen",
+          "track_genre": "mandopop",
+          "energy": 0.414,
+          "valence": 0.352,
+          "tempo": 76.953,
+          "danceability": 0.487
+        },
+        {
+          "track_name": "我們沒有在一起",
+          "artists": "Rene Liu",
+          "track_genre": "mandopop",
+          "energy": 0.502,
+          "valence": 0.307,
+          "tempo": 110.076,
+          "danceability": 0.662
+        },
+        {
+          "track_name": "我的朋友在那裡",
+          "artists": "風格童星組合",
+          "track_genre": "children",
+          "energy": 0.389,
+          "valence": 0.808,
+          "tempo": 76.888,
+          "danceability": 0.815
+        },
+        {
+          "track_name": "訣愛 (劇集《蒼蘭訣》片頭曲)",
+          "artists": "詹雯婷",
+          "track_genre": "singer-songwriter",
+          "energy": 0.62,
+          "valence": 0.169,
+          "tempo": 142.026,
+          "danceability": 0.45
+        }
+      ]
+    }
+  ]
+}
